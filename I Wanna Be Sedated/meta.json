@@ -1,0 +1,70 @@
+{
+  "title": "I Wanna Be Sedated",
+  "artist": "Ramones",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 11 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 29,
+      "text": "Just get me to the airport, put me on a plane"
+    },
+    {
+      "bar": 45,
+      "text": "Twenty twenty twenty four hours to go"
+    },
+    {
+      "bar": 61,
+      "text": "Just put me in a wheelchair, get me on a plane"
+    },
+    {
+      "bar": 77,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 85,
+      "text": "F#"
+    },
+    {
+      "bar": 105,
+      "text": "Just put me in a wheelchair, get me to the show"
+    },
+    {
+      "bar": 121,
+      "text": "Twenty twenty twenty four hours to go"
+    },
+    {
+      "bar": 137,
+      "text": "Just put me in a wheelchair, get me to the show"
+    },
+    {
+      "bar": 153,
+      "text": "Babababa, bababababa, I want to be sedated"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1954011"
+}

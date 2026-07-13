@@ -1,0 +1,66 @@
+{
+  "title": "I Shot the Sheriff",
+  "artist": "Eric Clapton",
+  "bpm": 120,
+  "key": "Gm",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 257,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I shot the sheriff, but I did not shoot the deputy"
+    },
+    {
+      "bar": 9,
+      "text": "Bb/Eb     Dm7         Gm"
+    },
+    {
+      "bar": 53,
+      "text": "I shot the sheriff, but I swear it was in selfdefense"
+    },
+    {
+      "bar": 61,
+      "text": "Bb/Eb Dm7                Gm"
+    },
+    {
+      "bar": 109,
+      "text": "I shot the sheriff, but I swear it was in selfdefense"
+    },
+    {
+      "bar": 117,
+      "text": "Bb/Eb        Dm7         Gm"
+    },
+    {
+      "bar": 165,
+      "text": "I shot the sheriff, but I did not shoot the deputy"
+    },
+    {
+      "bar": 173,
+      "text": "Bb/Eb   Dm7              Gm"
+    },
+    {
+      "bar": 221,
+      "text": "I shot the sheriff, but I did not shoot the deputy, oh, no"
+    },
+    {
+      "bar": 229,
+      "text": "Bb/Eb Dm7 Gm Bb/Eb Dm7 Gm"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2596368"
+}

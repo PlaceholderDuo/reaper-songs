@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL SOME KIND OF WONDERFUL TABS",
+  "artist": "Grand Funk Railroad",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 373,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "D"
+    },
+    {
+      "bar": 9,
+      "text": "D"
+    },
+    {
+      "bar": 73,
+      "text": "She's some kind of wonderful"
+    },
+    {
+      "bar": 105,
+      "text": "D"
+    },
+    {
+      "bar": 165,
+      "text": "She's some kind of wonderful"
+    },
+    {
+      "bar": 197,
+      "text": "D"
+    },
+    {
+      "bar": 217,
+      "text": "Bm"
+    },
+    {
+      "bar": 265,
+      "text": "G"
+    },
+    {
+      "bar": 317,
+      "text": "G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

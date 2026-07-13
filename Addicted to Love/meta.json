@@ -1,0 +1,74 @@
+{
+  "title": "Addicted to Love",
+  "artist": "Robert Palmer",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "beginner",
+  "duration_bars": 517,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 12 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 17,
+      "text": "A"
+    },
+    {
+      "bar": 77,
+      "text": "B7sus4/F# B7sus4/F#                          Dsus2"
+    },
+    {
+      "bar": 109,
+      "text": "A"
+    },
+    {
+      "bar": 169,
+      "text": "B7sus4/F# B7sus4/F#                          Dsus2"
+    },
+    {
+      "bar": 201,
+      "text": "A"
+    },
+    {
+      "bar": 253,
+      "text": "A"
+    },
+    {
+      "bar": 321,
+      "text": "Your lights are on, but you're not home"
+    },
+    {
+      "bar": 329,
+      "text": "G"
+    },
+    {
+      "bar": 353,
+      "text": "B7sus4/F#                              Dsus2                   A"
+    },
+    {
+      "bar": 377,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "269249"
+}

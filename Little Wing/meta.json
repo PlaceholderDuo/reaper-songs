@@ -1,0 +1,66 @@
+{
+  "title": "Little Wing",
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "bpm": 120,
+  "key": "Ebm",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 101,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 9,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 17,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 25,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 33,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 41,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 49,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 57,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 65,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    },
+    {
+      "bar": 73,
+      "text": "Bbm7 Am7 Abm7 B Gb Abadd9 Gbadd9 Eadd9 B"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1937997"
+}

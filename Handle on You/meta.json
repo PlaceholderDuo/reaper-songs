@@ -1,0 +1,49 @@
+{
+  "title": "Handle on You",
+  "artist": "Parker McCollum",
+  "bpm": 120,
+  "key": "F#",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I went and bought the biggest bottle they got 'cause you're gone"
+    },
+    {
+      "bar": 21,
+      "text": "Tennessee and Kentucky"
+    },
+    {
+      "bar": 65,
+      "text": "I tell myself that I should quit, but I don't listen to drunks"
+    },
+    {
+      "bar": 85,
+      "text": "Tennessee and Kentucky"
+    },
+    {
+      "bar": 133,
+      "text": "After all this back and forth, a fifth won't do"
+    },
+    {
+      "bar": 141,
+      "text": "Handle on you"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

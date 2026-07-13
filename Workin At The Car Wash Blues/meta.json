@@ -1,0 +1,74 @@
+{
+  "ug_tab_id": "707183",
+  "title": "Workin At The Car Wash Blues",
+  "artist": "Jim Croce",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 169,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 12 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "WORKIN' AT THE CAR WASH BLUES"
+    },
+    {
+      "bar": 13,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 21,
+      "text": "Well, I had just got out from the county prison"
+    },
+    {
+      "bar": 45,
+      "text": "Now I got them steadily depressin', low down mind messin'"
+    },
+    {
+      "bar": 53,
+      "text": "Well, I should be sittin' in an air conditioned"
+    },
+    {
+      "bar": 77,
+      "text": "With them steadily depressin', low down mind messin'"
+    },
+    {
+      "bar": 85,
+      "text": "You know a man of my ability he should be smokin' on a big cigar"
+    },
+    {
+      "bar": 97,
+      "text": "Well, all I can do is to shake my head"
+    },
+    {
+      "bar": 121,
+      "text": "'Cause I got them steadily depressin', low down mind messin'"
+    },
+    {
+      "bar": 129,
+      "text": "|    |    |   |   |"
+    },
+    {
+      "bar": 137,
+      "text": "So baby, don't expect to see me"
+    },
+    {
+      "bar": 145,
+      "text": "'Cause I got them steadily depressin', low down mind messin'"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

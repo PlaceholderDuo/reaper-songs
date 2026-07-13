@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL I GOT AWAY WITH YOU TABS",
+  "artist": "Luke Combs",
+  "bpm": 120,
+  "key": "Db",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 289,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "D Bm/D Dmaj7sus2 D"
+    },
+    {
+      "bar": 9,
+      "text": "D                            Bm/D            Dmaj7sus2"
+    },
+    {
+      "bar": 33,
+      "text": "G"
+    },
+    {
+      "bar": 57,
+      "text": "D"
+    },
+    {
+      "bar": 109,
+      "text": "Well lookin' like you do"
+    },
+    {
+      "bar": 129,
+      "text": "G"
+    },
+    {
+      "bar": 149,
+      "text": "D"
+    },
+    {
+      "bar": 189,
+      "text": "G"
+    },
+    {
+      "bar": 209,
+      "text": "D"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

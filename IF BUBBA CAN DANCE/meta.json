@@ -1,0 +1,29 @@
+{
+  "title": "IF BUBBA CAN DANCE",
+  "artist": "Shenandoah",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 105,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "If Bubba Can Dance"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

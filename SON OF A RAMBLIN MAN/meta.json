@@ -1,0 +1,57 @@
+{
+  "title": "SON OF A RAMBLIN MAN",
+  "artist": "Cody Johnson",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 233,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "https://www.youtube.com/watch?v=j1SF1G2YZtw"
+    },
+    {
+      "bar": 9,
+      "text": "E E E D E x2"
+    },
+    {
+      "bar": 17,
+      "text": "E"
+    },
+    {
+      "bar": 73,
+      "text": "I'm a son of a ramblin' man"
+    },
+    {
+      "bar": 93,
+      "text": "E"
+    },
+    {
+      "bar": 149,
+      "text": "I'm a son of a ramblin' man"
+    },
+    {
+      "bar": 173,
+      "text": "I'm a son of a ramblin' man"
+    },
+    {
+      "bar": 213,
+      "text": "I come from a long long line"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

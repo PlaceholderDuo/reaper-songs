@@ -1,0 +1,23 @@
+{title: Long As I Can See the Light}
+{artist: Creedence Clearwater Revival}
+{key: G}
+
+{start_of_verse: Long as I can see the light... 1}
+@bar=18  Long as I can see the light...
+{end_of_verse}
+
+{start_of_verse: Long as the rivers flow... 2}
+Long as the rivers flow...
+{end_of_verse}
+
+{start_of_verse: Going down to the river... 3}
+Going down to the river...
+{end_of_verse}
+
+{start_of_verse: And I won't be home late... 4}
+And I won't be home late...
+{end_of_verse}
+
+{start_of_verse: Long as I can see the light... 5}
+@bar=32  Long as I can see the light...
+{end_of_verse}

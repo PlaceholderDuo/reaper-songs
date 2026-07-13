@@ -1,0 +1,37 @@
+{
+  "title": "OLD ENOUGH TO KNOW BETTER",
+  "artist": "Wade Hayes",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 173,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 3 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "#----------------------------------PLEASE"
+    },
+    {
+      "bar": 121,
+      "text": "Verse3: When the eagle flies on Friday, well he barely leaves the ground"
+    },
+    {
+      "bar": 137,
+      "text": "Coda:\t\tB                              F# (stop)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

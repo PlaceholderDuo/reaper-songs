@@ -1,0 +1,62 @@
+{
+  "title": "GIMME THREE STEPS",
+  "artist": "Lynyrd Skynyrd",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 169,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "I was cuttin' the rug down at a place called 'The Jug'"
+    },
+    {
+      "bar": 41,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 49,
+      "text": "I was scared and fearing for my life,"
+    },
+    {
+      "bar": 81,
+      "text": "Oh, won't you gimme three steps, gimme three steps mister,"
+    },
+    {
+      "bar": 97,
+      "text": "Solo 2"
+    },
+    {
+      "bar": 105,
+      "text": "Oh, well the crowd cleared away and I began to pray"
+    },
+    {
+      "bar": 137,
+      "text": "Oh, won't you gimme three steps, gimme three steps mister,"
+    },
+    {
+      "bar": 153,
+      "text": "(repeat and fade)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2550054"
+}

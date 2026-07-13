@@ -1,0 +1,53 @@
+{
+  "title": "SOMEWHERE IN THE MIDDLE BETWEEN RIGHT AND WRONG",
+  "artist": "Josh Ward",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 117,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Well I met in a small town bar not far from home"
+    },
+    {
+      "bar": 17,
+      "text": "She said I can be had but I can't be bought"
+    },
+    {
+      "bar": 33,
+      "text": "She said you know I never was the kind to spread it around"
+    },
+    {
+      "bar": 49,
+      "text": "She said I can be had but I can't be bought"
+    },
+    {
+      "bar": 65,
+      "text": "A - D - A - E - A"
+    },
+    {
+      "bar": 73,
+      "text": "Ya its her kind of love keeps me coming back time after time"
+    },
+    {
+      "bar": 89,
+      "text": "She said I can be had but I can't be bought"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

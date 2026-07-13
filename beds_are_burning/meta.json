@@ -1,0 +1,46 @@
+{
+  "title": "Beds Are Burning",
+  "artist": "Midnight Oil",
+  "bpm": 118,
+  "key": "Em",
+  "duration_bars": 112,
+  "time_sig": [4, 4],
+  "snapshot_id": 14,
+  "count_in_bars": 2,
+  "notes": "Drive the quarter-note pulse. Guitar: crunchy chorus tone, palm-mute verses, ring out on chorus. Keys: organ pad throughout, mirror riff on intro/outro. Bass: locked eighth-note feel on root riff. Vocal: aggressive, strained delivery — Peter Garrett style, commit to the anger in the pre-chorus. Biggest dynamic shift: 'The time has come' pre-chorus builds into big open chorus. Solo: 16 bars over verse changes (E/G/A vamp), pentatonic-based, build intensity through the section. Outro: riff repeats and fades.",
+  "lyrics": [
+    { "bar": 1,   "text": "🎸 Intro — riff with keys over E G A" },
+    { "bar": 9,   "text": "Out where the river broke / The bloodwood and the desert oak / Holden wrecks and boiling diesels / Steam in forty-five degrees" },
+    { "bar": 17,  "text": "The time has come / To say fair's fair / To pay the rent / To pay our share / The time has come / A fact's a fact / It belongs to them / Let's give it back" },
+    { "bar": 25,  "text": "How can we dance when our earth is turning? / How do we sleep while our beds are burning? / How can we dance when our earth is turning? / How do we sleep while our beds are burning?" },
+    { "bar": 33,  "text": "The time has come / To say fair's fair / To pay the rent now / To pay our share" },
+    { "bar": 37,  "text": "Four wheels scare the cockatoos / From Kintore East to Yuendumu / The western desert lives and breathes / In forty-five degrees" },
+    { "bar": 45,  "text": "The time has come / To say fair's fair / To pay the rent / To pay our share / The time has come / A fact's a fact / It belongs to them / Let's give it back" },
+    { "bar": 53,  "text": "How can we dance when our earth is turning? / How do we sleep while our beds are burning? / How can we dance when our earth is turning? / How do we sleep while our beds are burning?" },
+    { "bar": 61,  "text": "The time has come / To say fair's fair / To pay the rent now / To pay our share" },
+    { "bar": 65,  "text": "🎸 Solo — 16 bars over verse changes" },
+    { "bar": 81,  "text": "The time has come / To say fair's fair / To pay the rent now / To pay our share / The time has come / A fact's a fact / It belongs to them / We're gonna give it back" },
+    { "bar": 89,  "text": "How can we dance when our earth is turning? / How do we sleep while our beds are burning? / How can we dance when our earth is turning? / How do we sleep while our beds are burning?" },
+    { "bar": 97,  "text": "How can we dance? / How do we sleep? / Beds are burning" },
+    { "bar": 105, "text": "🎸 Outro — riff and keys fade" }
+  ],
+  "sections": [
+    { "bar": 1, "name": "Intro", "snapshot_id": 1 },
+    { "bar": 9, "name": "Verse 1", "snapshot_id": 2 },
+    { "bar": 17, "name": "Pre-Chorus 1", "snapshot_id": 3 },
+    { "bar": 25, "name": "Chorus 1", "snapshot_id": 4 },
+    { "bar": 33, "name": "Pre-Chorus 2", "snapshot_id": 5 },
+    { "bar": 37, "name": "Verse 2", "snapshot_id": 6 },
+    { "bar": 45, "name": "Pre-Chorus 3", "snapshot_id": 7 },
+    { "bar": 53, "name": "Chorus 2", "snapshot_id": 8 },
+    { "bar": 61, "name": "Pre-Chorus 4", "snapshot_id": 9 },
+    { "bar": 65, "name": "Solo", "snapshot_id": 10 },
+    { "bar": 81, "name": "Pre-Chorus 5", "snapshot_id": 11 },
+    { "bar": 89, "name": "Chorus 3", "snapshot_id": 12 },
+    { "bar": 97, "name": "Tag", "snapshot_id": 13 },
+    { "bar": 105, "name": "Outro", "snapshot_id": 14 }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 14 }
+  ]
+}

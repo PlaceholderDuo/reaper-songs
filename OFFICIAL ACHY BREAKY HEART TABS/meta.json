@@ -1,0 +1,53 @@
+{
+  "title": "OFFICIAL ACHY BREAKY HEART TABS",
+  "artist": "Billy Ray Cyrus",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 281,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 61,
+      "text": "A"
+    },
+    {
+      "bar": 101,
+      "text": "A"
+    },
+    {
+      "bar": 153,
+      "text": "A"
+    },
+    {
+      "bar": 193,
+      "text": "A"
+    },
+    {
+      "bar": 265,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

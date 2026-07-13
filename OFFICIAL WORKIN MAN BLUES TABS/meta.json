@@ -1,0 +1,49 @@
+{
+  "title": "OFFICIAL WORKIN MAN BLUES TABS",
+  "artist": "Merle Haggard",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 145,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 45,
+      "text": "A"
+    },
+    {
+      "bar": 73,
+      "text": "A"
+    },
+    {
+      "bar": 101,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 109,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{title: Pride and Joy}
+{artist: Stevie Ray Vaughan}
+{key: E}
+
+{start_of_verse: You're my pride and joy... 1}
+@bar=24  You're my pride and joy...
+{end_of_verse}
+
+{start_of_verse: You're my pride and joy... 2}
+You're my pride and joy...
+{end_of_verse}
+
+{start_of_verse: Well I love my baby... 3}
+Well I love my baby...
+{end_of_verse}
+
+{start_of_verse: You're my pride and joy... 4}
+You're my pride and joy...
+{end_of_verse}

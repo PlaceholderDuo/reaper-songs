@@ -1,0 +1,61 @@
+{
+  "title": "Its a Great Day to Be Alive",
+  "artist": "Travis Tritt",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 209,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I got rice cooking in the microwave"
+    },
+    {
+      "bar": 33,
+      "text": "And it's a great day to be alive"
+    },
+    {
+      "bar": 53,
+      "text": "It's been fifteen years since I left home"
+    },
+    {
+      "bar": 85,
+      "text": "And it's a great day to be alive"
+    },
+    {
+      "bar": 105,
+      "text": "Sometimes it's lonely, sometimes it's only me"
+    },
+    {
+      "bar": 129,
+      "text": "ahooh"
+    },
+    {
+      "bar": 137,
+      "text": "Well, I might go get me a new tattoo"
+    },
+    {
+      "bar": 149,
+      "text": "And it's a great day to be alive"
+    },
+    {
+      "bar": 189,
+      "text": "Ahooh"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "GEORGIA PEACHES",
+  "artist": "Cody Johnson",
+  "bpm": 120,
+  "key": "Bb",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "Beginner",
+  "duration_bars": 317,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "GEORGIA PEACHES"
+    },
+    {
+      "bar": 17,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 25,
+      "text": "A"
+    },
+    {
+      "bar": 57,
+      "text": "A"
+    },
+    {
+      "bar": 97,
+      "text": "D"
+    },
+    {
+      "bar": 145,
+      "text": "A"
+    },
+    {
+      "bar": 169,
+      "text": "D"
+    },
+    {
+      "bar": 213,
+      "text": "A"
+    },
+    {
+      "bar": 253,
+      "text": "D"
+    },
+    {
+      "bar": 301,
+      "text": "Yes, sir"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

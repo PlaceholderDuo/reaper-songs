@@ -1,0 +1,42 @@
+{
+  "title": "The Sky Is Crying",
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "bpm": 120,
+  "key": "B",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 133,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 4 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "B7"
+    },
+    {
+      "bar": 41,
+      "text": "I saw my baby early one morning"
+    },
+    {
+      "bar": 77,
+      "text": "B7"
+    },
+    {
+      "bar": 85,
+      "text": "I've got a real real real real bad feelin'"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2780107"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "T-R-O-U-B-L-E",
+  "artist": "Travis Tritt",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 197,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Well I play an old guitar from nine till half past o-ne"
+    },
+    {
+      "bar": 17,
+      "text": "Well hello T-R-O-U-B-L-E"
+    },
+    {
+      "bar": 41,
+      "text": "G"
+    },
+    {
+      "bar": 73,
+      "text": "Caus-e mama never told me 'bout nothin' like Y-O-U"
+    },
+    {
+      "bar": 93,
+      "text": "G"
+    },
+    {
+      "bar": 125,
+      "text": "Cause the world ain't ready for nothing like Y-O-U"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "ug_tab_id": "56559",
+  "title": "Old Man",
+  "artist": "Neil Young",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 189,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "First chord is played as follows..."
+    },
+    {
+      "bar": 37,
+      "text": "Old man, look at my life, I'm a lot like you were"
+    },
+    {
+      "bar": 45,
+      "text": "Old man, look at my life"
+    },
+    {
+      "bar": 61,
+      "text": "Love lost, such a cost"
+    },
+    {
+      "bar": 85,
+      "text": "Old man, take a look at my life I'm a lot like you"
+    },
+    {
+      "bar": 97,
+      "text": "Lullabies, look in your eyes"
+    },
+    {
+      "bar": 113,
+      "text": "I've been first and last"
+    },
+    {
+      "bar": 129,
+      "text": "Old man, take a look at my life I'm a lot like you"
+    },
+    {
+      "bar": 141,
+      "text": "Old man, look at my life, I'm a lot like you were"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

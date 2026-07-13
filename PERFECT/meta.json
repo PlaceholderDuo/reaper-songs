@@ -1,0 +1,70 @@
+{
+  "title": "PERFECT",
+  "artist": "Ed Sheeran",
+  "bpm": 120,
+  "key": "Ab",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "Intermediate",
+  "duration_bars": 241,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 11 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Capo: 1st fret"
+    },
+    {
+      "bar": 81,
+      "text": "G"
+    },
+    {
+      "bar": 89,
+      "text": "I found a love for me"
+    },
+    {
+      "bar": 105,
+      "text": "G"
+    },
+    {
+      "bar": 125,
+      "text": "Baby, I'm dancing in the dark, with you between my arms"
+    },
+    {
+      "bar": 145,
+      "text": "Well, I found a woman, stronger than anyone I know"
+    },
+    {
+      "bar": 161,
+      "text": "We are still kids, but we're so in love, fighting against all odds"
+    },
+    {
+      "bar": 177,
+      "text": "Baby, I'm dancing in the dark, with you between my arms"
+    },
+    {
+      "bar": 193,
+      "text": "|(G) | G | Em | % |"
+    },
+    {
+      "bar": 201,
+      "text": "Baby, I'm dancing in the dark, with you between my arms"
+    },
+    {
+      "bar": 217,
+      "text": "G/B     C           Dsus4    D          G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1956589"
+}

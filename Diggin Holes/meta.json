@@ -1,0 +1,45 @@
+{
+  "title": "Diggin Holes",
+  "artist": "Brent Cobb",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 217,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G"
+    },
+    {
+      "bar": 45,
+      "text": "G"
+    },
+    {
+      "bar": 89,
+      "text": "G"
+    },
+    {
+      "bar": 133,
+      "text": "Oh, when it comes to love, I ain't got a clue"
+    },
+    {
+      "bar": 153,
+      "text": "G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

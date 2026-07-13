@@ -1,0 +1,57 @@
+{
+  "title": "Fast As You",
+  "artist": "Dwight Yoakam",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 341,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 13,
+      "text": "E"
+    },
+    {
+      "bar": 53,
+      "text": "E"
+    },
+    {
+      "bar": 93,
+      "text": "A"
+    },
+    {
+      "bar": 133,
+      "text": "E"
+    },
+    {
+      "bar": 177,
+      "text": "A"
+    },
+    {
+      "bar": 217,
+      "text": "E"
+    },
+    {
+      "bar": 325,
+      "text": "E"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

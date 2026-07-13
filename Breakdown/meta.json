@@ -1,0 +1,50 @@
+{
+  "title": "Breakdown",
+  "artist": "Tom Petty And The Heartbreakers",
+  "bpm": 120,
+  "key": "Am",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 141,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "It's alright if you love me"
+    },
+    {
+      "bar": 29,
+      "text": "There is no sense in pretending"
+    },
+    {
+      "bar": 49,
+      "text": "Baby, breakdown, go and give it to me"
+    },
+    {
+      "bar": 93,
+      "text": "Breakdown, go and give it to me"
+    },
+    {
+      "bar": 121,
+      "text": "It's all right"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2580078"
+}

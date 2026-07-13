@@ -1,0 +1,58 @@
+{
+  "title": "Margaritaville",
+  "artist": "Jimmy Buffett",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 217,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "e|-5-5-5-3-5--5-5-5-3-5--7-7-7-5-3-2---|"
+    },
+    {
+      "bar": 25,
+      "text": "D"
+    },
+    {
+      "bar": 53,
+      "text": "Wastin' away again in Margaritaville, searchin' for my lost shaker"
+    },
+    {
+      "bar": 77,
+      "text": "D"
+    },
+    {
+      "bar": 105,
+      "text": "Wastin' away again in Margaritaville, searchin' for my lost shaker"
+    },
+    {
+      "bar": 137,
+      "text": "D"
+    },
+    {
+      "bar": 165,
+      "text": "Wastin' away again in Margaritaville, searchin' for my lost shaker"
+    },
+    {
+      "bar": 201,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "344491"
+}

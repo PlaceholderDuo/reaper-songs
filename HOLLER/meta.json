@@ -1,0 +1,53 @@
+{
+  "title": "HOLLER",
+  "artist": "Granger Smith & Earl Dibbles Jr.",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 273,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "C# Eb Fm C# Eb Fm (x2)"
+    },
+    {
+      "bar": 9,
+      "text": "Cold cans in the blue boxes"
+    },
+    {
+      "bar": 41,
+      "text": "Raise em' up to the sky"
+    },
+    {
+      "bar": 81,
+      "text": "Doubled up rockin' 2 flags"
+    },
+    {
+      "bar": 129,
+      "text": "Raise em' up to the sky"
+    },
+    {
+      "bar": 177,
+      "text": "I’m 'bout to get the fuse lit"
+    },
+    {
+      "bar": 229,
+      "text": "Raise em' up to the sky"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2912915",
+  "tuning": "E A D G B E",
+  "difficulty": "novice"
+}

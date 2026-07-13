@@ -1,0 +1,57 @@
+{
+  "title": "Lay Down Sally Chords",
+  "artist": "Eric Clapton",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 221,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "| A   | A   | A   | A   | x2"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 41,
+      "text": "Lay down, Sally, and rest here in my arms."
+    },
+    {
+      "bar": 65,
+      "text": "A"
+    },
+    {
+      "bar": 105,
+      "text": "Lay down, Sally, and rest here in my arms."
+    },
+    {
+      "bar": 129,
+      "text": "A"
+    },
+    {
+      "bar": 169,
+      "text": "Lay down, Sally, and rest here in my arms."
+    },
+    {
+      "bar": 201,
+      "text": "| A   |"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

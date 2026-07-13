@@ -1,0 +1,65 @@
+{title: GIMME THREE STEPS}
+{artist: Lynyrd Skynyrd}
+{key: }
+
+{start_of_verse: Intro 1}
+{end_of_verse}
+
+{start_of_verse: Verse 1}
+@bar=23  [D]I [D]was cuttin' the rug down at a place called 'The Jug'
+@bar=25  [A]with [A]a girl named Linda Lou
+@bar=27  [D]When [D]in walked a man with a gun in his hand,
+@bar=29  [E]he [A]was looking for you know who.
+@bar=31  [D]He [D]said "Hey there fellow with the hair coloured yellow,
+@bar=33  [G]watcha [F#]tryin' [F]to [E]prove?
+@bar=34  [D]Cuz [D]thatsa my woman there and I'm a man who cares
+@bar=36  [A]and [D]this might be all for you" (I said "excuse me!")
+{end_of_verse}
+
+{start_of_verse: Solo 1}
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+@bar=47  [D]I [D]was scared and fearing for my life,
+@bar=49  [A]I [A]was shaking like a leaf on a tree
+@bar=51  [D]Cuz [D]he was lean and mean and big and bad, Lord,
+@bar=53  [E]a [A]pointing that gun at me
+@bar=54  [D]"Oh [D]wait a minute mister, I didn't even kiss her,
+@bar=56  [G]don't [F#]want [F]no [E]trouble with you
+@bar=58  [D]and [D]I know you don't owe me but I wish you would let me
+@bar=60  [A]ask [D]one favor from you
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=62  [D]Oh, [D]won't you gimme three steps, gimme three steps mister,
+@bar=64  [A]gimme [A]three steps toward the door?
+@bar=66  [D]Gimme [D]three steps, gimme three steps mister
+@bar=68  [A]and [D]you'll never see me no more. For sure"
+{end_of_chorus}
+
+{start_of_verse: Solo 2}
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+@bar=71  [D]Oh, [D]well the crowd cleared away and I began to pray
+@bar=87  [A]and [A]the water fell on the floor.
+@bar=89  [D]And [D]I'm telling you, son, well it ain't no fun,
+@bar=91  [E]staring [A]straight down a forty-four.
+@bar=93  [D]Well, [D]he turned and screamed at Linda Lou,
+@bar=95  [G]and [F#]that's [F]the [E]break I was looking for
+@bar=96  [D]and [D]you could hear me screaming a mile away
+@bar=98  [A]as [D]I was headed out toward the door.
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=101  [D]Oh, [D]won't you gimme three steps, gimme three steps mister,
+@bar=103  [A]gimme [A]three steps toward the door?
+@bar=105  [D]Gimme [D]three steps, gimme three steps mister
+@bar=106  [A]and [D]you'll never see me no more. (Show me the back door)
+{end_of_chorus}
+
+{start_of_verse: Outro 1}
+(repeat and fade)
+X
+{end_of_verse}
+

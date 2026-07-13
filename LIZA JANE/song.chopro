@@ -1,0 +1,53 @@
+{title: LIZA JANE}
+{artist: Vince Gill}
+{key: }
+
+{start_of_verse: Verse 1}
+Artist: Vince Gill
+Song Title: Liza Jane
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+A
+@bar=5  You've got my number.  You've got my name.
+@bar=11  [C]So [D]why [G]don't [A]you call me, little Liza Jane?
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+A
+@bar=16  You've got that body.  You've got that frame.
+@bar=22  [C]So [D]why [G]don't [A]you call me, little Liza Jane?
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=27  [D]Girl [A]I [D]got [A]it bad for you. There ain't nothing I won't do.
+@bar=30  [D]Just [A]one [E]kiss and I'll never be the same.
+A
+@bar=32  Little Liza Jane, oh little Liza Jane.
+[Instrumental]
+{end_of_chorus}
+
+{start_of_verse: Verse 4}
+A
+@bar=51  Now you've heard my story.  You've got to know my name.
+@bar=56  [C]So [D]why [A]don't you call me, little Liza Jane.
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=62  [D]Girl [A]I [D]got [A]it bad for you. There ain't nothing I won't do.
+@bar=64  [D]Just [A]one [E]kiss and I'll never be the same.
+A
+@bar=67  Little Liza Jane, oh little Liza Jane.
+{end_of_chorus}
+
+{start_of_verse: Outro 1}
+A
+@bar=73  Little Liza Jane  (Ooo Little Liza Jane, Little Liza Jane)
+A
+Little Liza Jane  (Ooo Little Liza Jane, Little Liza Jane)
+A
+Little Liza Jane  (Ooo Little Liza Jane, Little Liza Jane)
+A
+X
+{end_of_verse}
+

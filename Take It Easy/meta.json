@@ -1,0 +1,62 @@
+{
+  "title": "Take It Easy",
+  "artist": "Eagles",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 209,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G C D7sus4 G"
+    },
+    {
+      "bar": 9,
+      "text": "G"
+    },
+    {
+      "bar": 33,
+      "text": "sy, take it ea_sy"
+    },
+    {
+      "bar": 53,
+      "text": "G"
+    },
+    {
+      "bar": 73,
+      "text": "Come on, baby, don't say maybe"
+    },
+    {
+      "bar": 89,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 97,
+      "text": "Well, I'm a runnin' down the road tryin' to loosen my load"
+    },
+    {
+      "bar": 113,
+      "text": "sy, take it ea_sy"
+    },
+    {
+      "bar": 129,
+      "text": "C"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2213493"
+}

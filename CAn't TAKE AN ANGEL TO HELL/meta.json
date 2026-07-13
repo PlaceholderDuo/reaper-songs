@@ -1,0 +1,54 @@
+{
+  "title": "CAn't TAKE AN ANGEL TO HELL",
+  "artist": "Jacob Bryant",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 173,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "You can't shake a man's hand, then take back your word"
+    },
+    {
+      "bar": 25,
+      "text": "You can't make up excuses, time after time"
+    },
+    {
+      "bar": 41,
+      "text": "Girl, you know that I love you, I don't want to lose you"
+    },
+    {
+      "bar": 73,
+      "text": "I can't count the times that I've let you down"
+    },
+    {
+      "bar": 89,
+      "text": "Girl, you know that I love you, I don't want to lose you"
+    },
+    {
+      "bar": 121,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 129,
+      "text": "Girl, you know that I love you, I don't want to lose you"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

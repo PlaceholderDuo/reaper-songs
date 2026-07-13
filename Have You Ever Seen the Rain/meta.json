@@ -1,0 +1,58 @@
+{
+  "title": "Have You Ever Seen the Rain",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 120,
+  "key": "C",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 221,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "C"
+    },
+    {
+      "bar": 9,
+      "text": "C"
+    },
+    {
+      "bar": 37,
+      "text": "C"
+    },
+    {
+      "bar": 65,
+      "text": "I wanna know,"
+    },
+    {
+      "bar": 93,
+      "text": "C"
+    },
+    {
+      "bar": 121,
+      "text": "C"
+    },
+    {
+      "bar": 149,
+      "text": "I wanna know,"
+    },
+    {
+      "bar": 181,
+      "text": "I wanna know,"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1946361"
+}

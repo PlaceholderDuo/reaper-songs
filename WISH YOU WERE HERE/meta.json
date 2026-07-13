@@ -1,0 +1,41 @@
+{
+  "title": "WISH YOU WERE HERE",
+  "artist": "Pink Floyd",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 197,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 4 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "e|------------------3-3----------------3-3---------|"
+    },
+    {
+      "bar": 77,
+      "text": "C                           D/F#"
+    },
+    {
+      "bar": 109,
+      "text": "C                   D/F#"
+    },
+    {
+      "bar": 141,
+      "text": "C                                  D/F#"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "44555",
+  "tuning": "E A D G B E",
+  "difficulty": "novice"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "OFFICIAL FOLSOM PRISON BLUES TABS",
+  "artist": "Johnny Cash",
+  "bpm": 120,
+  "key": "F",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "",
+  "duration_bars": 113,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I hear the train a comin',"
+    },
+    {
+      "bar": 25,
+      "text": "F"
+    },
+    {
+      "bar": 45,
+      "text": "I bet there's rich folks eating from a fancy dining car."
+    },
+    {
+      "bar": 73,
+      "text": "Well if they'd free me from this prison,"
+    },
+    {
+      "bar": 81,
+      "text": "If that railroad train was mine,"
+    },
+    {
+      "bar": 97,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

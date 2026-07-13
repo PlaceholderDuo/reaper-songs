@@ -1,0 +1,27 @@
+{title: Don't Stop Believin'}
+{artist: Journey}
+{key: E}
+
+{start_of_verse: Piano intro 1}
+Piano intro
+{end_of_verse}
+
+{start_of_verse: Just a small town girl... 1}
+@bar=12  Just a small town girl...
+{end_of_verse}
+
+{start_of_verse: A singer in a smoky room... 2}
+A singer in a smoky room...
+{end_of_verse}
+
+{start_of_verse: Strangers waiting up and down the boulevard... 3}
+Strangers waiting up and down the boulevard...
+{end_of_verse}
+
+{start_of_verse: Don't stop believin'... 4}
+Don't stop believin'...
+{end_of_verse}
+
+{start_of_verse: Don't stop believin'... 5}
+Don't stop believin'...
+{end_of_verse}

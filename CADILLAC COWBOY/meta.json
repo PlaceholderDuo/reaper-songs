@@ -1,0 +1,29 @@
+{
+  "title": "CADILLAC COWBOY",
+  "artist": "Chris LeDoux",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 141,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "CADILLAC COWBOY"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Urgent",
+  "artist": "Mollie Marlowe",
+  "bpm": 132,
+  "key": "A",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 12,
+  "notes": "Up-tempo catchy tune. Punchy brass harmonies. Punchy snare on backbeats.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎤 Intro" },
+    { "bar": 9,  "text": "I need you to know that I'm hurting..." },
+    { "bar": 17, "text": "That your laughter is mine..." },
+    { "bar": 25, "text": "I'm lost in confusion..." },
+    { "bar": 33, "text": "🎤 Solo" },
+    { "bar": 57, "text": "Yes, you need this too..." },
+    { "bar": 73, "text": "It's getting urgent..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 12 }
+  ]
+}

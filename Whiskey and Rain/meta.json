@@ -1,0 +1,53 @@
+{
+  "title": "Whiskey and Rain",
+  "artist": "Michael Ray",
+  "bpm": 120,
+  "key": "Bbm",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 293,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Abm"
+    },
+    {
+      "bar": 9,
+      "text": "It's been a downpour, beating on the tin roof"
+    },
+    {
+      "bar": 45,
+      "text": "Yeah, whiskey and rain coming down, coming down"
+    },
+    {
+      "bar": 97,
+      "text": "Abm"
+    },
+    {
+      "bar": 133,
+      "text": "Abm"
+    },
+    {
+      "bar": 189,
+      "text": "Misery loves company"
+    },
+    {
+      "bar": 197,
+      "text": "Yeah, whiskey and rain coming down, coming down"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

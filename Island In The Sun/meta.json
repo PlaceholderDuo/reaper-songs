@@ -1,0 +1,78 @@
+{
+  "ug_tab_id": "852868",
+  "title": "Island In The Sun",
+  "artist": "Weezer",
+  "bpm": 120,
+  "key": "Em",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 201,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 13 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Em:  x79987"
+    },
+    {
+      "bar": 17,
+      "text": "Hip hip"
+    },
+    {
+      "bar": 33,
+      "text": "When you're on a holiday"
+    },
+    {
+      "bar": 49,
+      "text": "On an island in the sun"
+    },
+    {
+      "bar": 65,
+      "text": "Hip hip"
+    },
+    {
+      "bar": 73,
+      "text": "When you're on a golden sea"
+    },
+    {
+      "bar": 89,
+      "text": "On an island in the sun"
+    },
+    {
+      "bar": 105,
+      "text": "We'll run away together"
+    },
+    {
+      "bar": 117,
+      "text": "Hip hip"
+    },
+    {
+      "bar": 125,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 133,
+      "text": "On an island in the sun"
+    },
+    {
+      "bar": 149,
+      "text": "We'll run away together"
+    },
+    {
+      "bar": 161,
+      "text": "Hip hip"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

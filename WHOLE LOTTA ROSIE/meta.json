@@ -1,0 +1,50 @@
+{
+  "title": "WHOLE LOTTA ROSIE",
+  "artist": "AC/DC",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 297,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 61,
+      "text": "A"
+    },
+    {
+      "bar": 125,
+      "text": "You're a whole lotta woman"
+    },
+    {
+      "bar": 157,
+      "text": "A"
+    },
+    {
+      "bar": 221,
+      "text": "You're a whole lotta woman"
+    },
+    {
+      "bar": 253,
+      "text": "You're a whole lotta woman"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1969309"
+}

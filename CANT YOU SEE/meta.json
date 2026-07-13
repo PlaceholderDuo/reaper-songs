@@ -1,0 +1,62 @@
+{
+  "title": "CANT YOU SEE",
+  "artist": "The Marshall Tucker Band",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 213,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Can't You See"
+    },
+    {
+      "bar": 21,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 29,
+      "text": "D"
+    },
+    {
+      "bar": 69,
+      "text": "Can't you see, can't you see, what that woman, she been doin' to me"
+    },
+    {
+      "bar": 77,
+      "text": "D"
+    },
+    {
+      "bar": 105,
+      "text": "Can't you see, can't you see, what that woman, she been doin' to me"
+    },
+    {
+      "bar": 113,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 121,
+      "text": "D"
+    },
+    {
+      "bar": 161,
+      "text": "Can't you see, can't you see, what that woman, she been doin' to me"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "144303"
+}

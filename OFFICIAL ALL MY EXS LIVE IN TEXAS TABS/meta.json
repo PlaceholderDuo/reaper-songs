@@ -1,0 +1,53 @@
+{
+  "title": "OFFICIAL ALL MY EXS LIVE IN TEXAS TABS",
+  "artist": "George Strait",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 225,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 37,
+      "text": "A"
+    },
+    {
+      "bar": 97,
+      "text": "All my ex's live in Texas"
+    },
+    {
+      "bar": 121,
+      "text": "I remember that old Frio River"
+    },
+    {
+      "bar": 177,
+      "text": "All my ex's live in Texas"
+    },
+    {
+      "bar": 201,
+      "text": "Some folks think I'm hiding"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

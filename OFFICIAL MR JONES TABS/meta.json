@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL MR JONES TABS",
+  "artist": "Counting Crows",
+  "bpm": 120,
+  "key": "Am",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 429,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Shalalalalalala,"
+    },
+    {
+      "bar": 17,
+      "text": "I was down at the new Amsterdam staring at this yellowhaired girl,"
+    },
+    {
+      "bar": 73,
+      "text": "Cut up Maria! Show me some of them Spanish dances,"
+    },
+    {
+      "bar": 97,
+      "text": "F            G                           Gsus4 G   C"
+    },
+    {
+      "bar": 137,
+      "text": "I will paint my picture,"
+    },
+    {
+      "bar": 169,
+      "text": "G"
+    },
+    {
+      "bar": 217,
+      "text": "F"
+    },
+    {
+      "bar": 285,
+      "text": "Mister Jones and me"
+    },
+    {
+      "bar": 401,
+      "text": "F"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

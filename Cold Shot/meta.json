@@ -1,0 +1,61 @@
+{
+  "title": "Cold Shot",
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "bpm": 120,
+  "key": "Abm",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 97,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Abm7"
+    },
+    {
+      "bar": 9,
+      "text": "Abm7"
+    },
+    {
+      "bar": 21,
+      "text": "And that's a cold shot baby, yeah that's a drag."
+    },
+    {
+      "bar": 29,
+      "text": "Abm7"
+    },
+    {
+      "bar": 41,
+      "text": "And that's a cold shot baby, yeah that's a drag."
+    },
+    {
+      "bar": 49,
+      "text": "Abm7"
+    },
+    {
+      "bar": 57,
+      "text": "I really meant I was sorry, for ever causin' you pain"
+    },
+    {
+      "bar": 65,
+      "text": "And that's a cold shot baby, yeah that's a drag"
+    },
+    {
+      "bar": 73,
+      "text": "So sad, too bad"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

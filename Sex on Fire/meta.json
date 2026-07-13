@@ -1,0 +1,58 @@
+{
+  "title": "Sex on Fire",
+  "artist": "Kings Of Leon",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 245,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "Don't make a sound"
+    },
+    {
+      "bar": 49,
+      "text": "E"
+    },
+    {
+      "bar": 69,
+      "text": "The break of the day"
+    },
+    {
+      "bar": 109,
+      "text": "E"
+    },
+    {
+      "bar": 141,
+      "text": "Rattling bones"
+    },
+    {
+      "bar": 185,
+      "text": "You your sex is on fire"
+    },
+    {
+      "bar": 217,
+      "text": "C#m"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1939111"
+}

@@ -1,0 +1,55 @@
+{title: Tequila Again}
+{artist: Brothers Osborne}
+{key: C}
+
+{start_of_verse: Intro 1}
+{end_of_verse}
+
+{start_of_verse: Verse 1}
+@bar=11  I'll never forget the first time kissed her
+@bar=13  And that's where the story begins
+@bar=15  At a dive bar named Gina's in Encinitas
+@bar=17  We met through a mutual friend
+@bar=19  Had a hell of a time and we went all night
+@bar=21  By morning she messed up my head
+@bar=23  I swore her off, but I'll be damned
+@bar=25  I fell in love with tequila again
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=26  We lost our minds, we danced all night
+@bar=29  Picked up right where we left off
+@bar=32  Raised hell with the boys
+@bar=33  Made all kinds of noise
+@bar=34  Singing at the top of our lungs
+@bar=36  Yeah once again I'll wake up on tile
+@bar=38  With the headache turned up to 10
+@bar=39  Asking myself why the hell
+@bar=42  I fell in love with tequila again
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+@bar=44  I've had some lovers, loved some more than others
+@bar=63  They've all been a bittersweet buzz
+@bar=66  And I've had some vices, most more than thrice
+@bar=67  And none does me quite like she does
+@bar=70  I try to forget her, wish I'd never met her
+But I'll let her waltz right on in
+@bar=74  Now come Friday night
+@bar=76  I'll fall right back in love with tequila again
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=78  We'll lose our minds, we'll dance all night
+@bar=80  Picked up right where we left off
+@bar=82  Raised hell with the boys
+@bar=83  Made all kinds of noise
+@bar=85  Singing at the top of our lungs
+@bar=87  Yeah once again I'll wake up on tile
+@bar=89  With the headache turned up to 10
+@bar=91  Asking myself why the hell
+@bar=93  I fell in love with tequila again
+@bar=94  They laid me down, I'll fall in and out
+@bar=99  Of love with tequila again
+{end_of_chorus}
+

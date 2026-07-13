@@ -1,0 +1,53 @@
+{
+  "title": "Life of Sin",
+  "artist": "Sturgill Simpson",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 145,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Two, three, four"
+    },
+    {
+      "bar": 9,
+      "text": "Well lately things have been a little complicated"
+    },
+    {
+      "bar": 29,
+      "text": "A little happiness, a little love was all I wanted"
+    },
+    {
+      "bar": 45,
+      "text": "A"
+    },
+    {
+      "bar": 81,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 89,
+      "text": "B7"
+    },
+    {
+      "bar": 113,
+      "text": "Well lately things have been a little complicated"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

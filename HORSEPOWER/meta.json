@@ -1,0 +1,62 @@
+{
+  "title": "HORSEPOWER",
+  "artist": "Chris LeDoux",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 325,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Horsepower - Chris LeDoux"
+    },
+    {
+      "bar": 13,
+      "text": "E"
+    },
+    {
+      "bar": 57,
+      "text": "When you get down to it"
+    },
+    {
+      "bar": 69,
+      "text": "A"
+    },
+    {
+      "bar": 129,
+      "text": "E"
+    },
+    {
+      "bar": 173,
+      "text": "I say more power to them"
+    },
+    {
+      "bar": 185,
+      "text": "A"
+    },
+    {
+      "bar": 249,
+      "text": "A"
+    },
+    {
+      "bar": 309,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2077063",
+  "tuning": "E A D G B E",
+  "capo": "1",
+  "difficulty": "novice"
+}

@@ -1,0 +1,74 @@
+{
+  "title": "American Pie",
+  "artist": "Don McLean",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 553,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 12 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G     D/F# Em        Am            C"
+    },
+    {
+      "bar": 57,
+      "text": "So bye, bye Miss American Pie"
+    },
+    {
+      "bar": 77,
+      "text": "Did you write the book of love"
+    },
+    {
+      "bar": 145,
+      "text": "I started singing bye, bye Miss American Pie Drove"
+    },
+    {
+      "bar": 165,
+      "text": "Now, for ten years we've been on our own"
+    },
+    {
+      "bar": 233,
+      "text": "We were singing bye, bye Miss American Pie Drove"
+    },
+    {
+      "bar": 253,
+      "text": "Helter skelter in a summer swelter"
+    },
+    {
+      "bar": 321,
+      "text": "We started singing bye, bye Miss American Pie Drove"
+    },
+    {
+      "bar": 341,
+      "text": "Oh, and there we were all in one place"
+    },
+    {
+      "bar": 409,
+      "text": "He was singing bye, bye Miss American Pie Drove"
+    },
+    {
+      "bar": 429,
+      "text": "G        D/F#     Em"
+    },
+    {
+      "bar": 505,
+      "text": "And they were singing bye, bye Miss American Pie"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2098503"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Pride and Joy",
+  "artist": "Stevie Ray Vaughan",
+  "bpm": 136,
+  "key": "E",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 9,
+  "notes": "TX shuffle. Heavy right hand. Quick chord stabs. Let the Dumble sing.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro riff" },
+    { "bar": 9,  "text": "You're my pride and joy..." },
+    { "bar": 17, "text": "You're my pride and joy..." },
+    { "bar": 25, "text": "Well I love my baby..." },
+    { "bar": 33, "text": "🎸 Solo" },
+    { "bar": 65, "text": "You're my pride and joy..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 9 }
+  ]
+}

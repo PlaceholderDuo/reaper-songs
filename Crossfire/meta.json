@@ -1,0 +1,57 @@
+{
+  "title": "Crossfire",
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "bpm": 120,
+  "key": "Ebm",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 9,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 37,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 49,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 69,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 81,
+      "text": "I need some kind of kindness"
+    },
+    {
+      "bar": 97,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 117,
+      "text": "Ebm7"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

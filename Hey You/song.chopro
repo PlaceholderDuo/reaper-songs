@@ -1,0 +1,51 @@
+{title: Hey You}
+{artist: Pink Floyd}
+{key: Em}
+
+{start_of_verse: Verse 1}
+{title: Hey You}
+{artist: Pink Floyd}
+{key: E}
+{start_of_verse: Chords}
+[Em]  [Dm]  [Bm]  [D]  [G]  [C]  [Am]
+{end_of_verse}
+@bar=18  Hey you!
+@bar=20  Out there in the cold,
+@bar=21  Get-ting lone-  ly, get-ting old,
+@bar=21  Can you feel me?
+@bar=24  Hey you!
+@bar=25  Stand-ing in  the aisles,
+@bar=26  With it-chy feet  and fad-ing smiles,
+@bar=27  Can you feel me?
+@bar=28  Hey you!
+@bar=30  Don't help them  to bu-ry  the light.
+@bar=33  Don't give in with-out  a fight.
+@bar=46  Hey you!
+Out there on your own,
+Sitt-ing na-  ked by  the phone,
+@bar=49  Would you touch me?
+@bar=52  Hey you!
+With your ear  a-gainst  the wall,
+Wait-ing for  some-one to call out,
+Would you touch me?
+Hey you!
+@bar=53  Would you help me  to car-ry  the stone?
+@bar=59  O-pen  your heart, I'm com-ing home.
+@bar=60  But it was on-ly fan-ta-sy.
+@bar=93  The wall was  too high, as you can see.
+@bar=96  No matt-er how  he tried he could not break free.
+@bar=100  And the worms  ate in-to  his brain.
+@bar=124  Hey you!
+@bar=125  Out there on the road,
+Al-ways do-ing what you're told,
+@bar=127  Can you help me?
+@bar=127  Hey you!
+Out there be-yond  the wall,
+Brea-king bo-ttles in  the hall,
+Can you help me?
+Hey you!
+@bar=130  Don't tell me  there's no hope  at all.
+@bar=134  To-ge-ther  we stand,
+@bar=136  Di-vi-ded  we fall.
+{end_of_verse}
+

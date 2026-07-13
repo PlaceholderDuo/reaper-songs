@@ -1,0 +1,53 @@
+{
+  "title": "HONKY TONK HARDWOOD FLOORS",
+  "artist": "Cody Johnson",
+  "bpm": 120,
+  "key": "Eb",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 189,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 41,
+      "text": "Them neon lights shinin' bright as diamonds"
+    },
+    {
+      "bar": 61,
+      "text": "E"
+    },
+    {
+      "bar": 93,
+      "text": "With them neon lights shinin' bright as diamonds"
+    },
+    {
+      "bar": 141,
+      "text": "With them neon lights shinin' bright as diamonds"
+    },
+    {
+      "bar": 173,
+      "text": "E"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

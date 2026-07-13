@@ -1,0 +1,58 @@
+{
+  "title": "Cant Find My Way Home",
+  "artist": "Blind Faith",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 117,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Come down off your throne, and leave your body alone."
+    },
+    {
+      "bar": 25,
+      "text": "Well I'm, near the end and I, just ain't got the time."
+    },
+    {
+      "bar": 41,
+      "text": "Come down on your own, and leave your money at home."
+    },
+    {
+      "bar": 57,
+      "text": "Well I'm, near the end and I, just ain't got the time."
+    },
+    {
+      "bar": 73,
+      "text": "Come down off your throne, and leave your body alone."
+    },
+    {
+      "bar": 89,
+      "text": "Well I'm, near the end and I, just ain't got the time."
+    },
+    {
+      "bar": 101,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "917463"
+}

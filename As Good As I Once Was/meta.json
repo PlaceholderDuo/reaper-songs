@@ -1,0 +1,58 @@
+{
+  "ug_tab_id": "200215",
+  "title": "As Good As I Once Was",
+  "artist": "Toby Keith",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "beginner",
+  "duration_bars": 221,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "She said, \"I seen you in here before.\""
+    },
+    {
+      "bar": 45,
+      "text": "I ain't as good as I once was"
+    },
+    {
+      "bar": 77,
+      "text": "I still hang out with my best friend. Dave"
+    },
+    {
+      "bar": 117,
+      "text": "I ain't as good as I once was"
+    },
+    {
+      "bar": 149,
+      "text": "I used to be hell on wheels"
+    },
+    {
+      "bar": 165,
+      "text": "I ain't as good as I once was"
+    },
+    {
+      "bar": 205,
+      "text": "Outro 1"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "title": "Aint No Sunshine",
+  "artist": "Bill Withers",
+  "bpm": 120,
+  "key": "Am",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 125,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Ain't no sunshine when she's gone"
+    },
+    {
+      "bar": 21,
+      "text": "Wonder if she's gone to stay"
+    },
+    {
+      "bar": 41,
+      "text": "Am7"
+    },
+    {
+      "bar": 81,
+      "text": "Only darkness every day"
+    },
+    {
+      "bar": 97,
+      "text": "Anytime she goes away"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

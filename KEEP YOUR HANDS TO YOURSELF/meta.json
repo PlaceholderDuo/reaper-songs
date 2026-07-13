@@ -1,0 +1,48 @@
+{
+  "title": "KEEP YOUR HANDS TO YOURSELF",
+  "artist": "The Georgia Satellites",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 153,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 49,
+      "text": "Ooh, baby, baby, baby, why you wan' treat me this a, way?"
+    },
+    {
+      "bar": 85,
+      "text": "Oh go, man, go"
+    },
+    {
+      "bar": 93,
+      "text": "A"
+    },
+    {
+      "bar": 137,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2598222",
+  "tuning": "E A D G B E"
+}

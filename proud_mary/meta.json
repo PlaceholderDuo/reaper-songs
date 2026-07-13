@@ -1,0 +1,23 @@
+{
+  "title": "Proud Mary",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 96,
+  "key": "D",
+  "duration_bars": 112,
+  "time_sig": [4, 4],
+  "snapshot_id": 3,
+  "notes": "Slow intro, then double-time feel at chorus. Tina Turner arrangement optional.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro (slow)" },
+    { "bar": 9,  "text": "Left a good job in the city..." },
+    { "bar": 17, "text": "Rollin', rollin', rollin' on the river..." },
+    { "bar": 33, "text": "Cleaned a lot of plates in Memphis..." },
+    { "bar": 41, "text": "Rollin', rollin', rollin' on the river..." },
+    { "bar": 57, "text": "🎸 Solo" },
+    { "bar": 73, "text": "If you come down to the river..." },
+    { "bar": 81, "text": "Rollin', rollin', rollin' on the river..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 3 }
+  ]
+}

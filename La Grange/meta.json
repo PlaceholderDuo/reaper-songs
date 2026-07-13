@@ -1,0 +1,42 @@
+{
+  "title": "La Grange",
+  "artist": "ZZ Top",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 153,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 4 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A5"
+    },
+    {
+      "bar": 9,
+      "text": "A5"
+    },
+    {
+      "bar": 73,
+      "text": "A5"
+    },
+    {
+      "bar": 109,
+      "text": "Am/G F#m7b5 F7M A5"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1919569"
+}

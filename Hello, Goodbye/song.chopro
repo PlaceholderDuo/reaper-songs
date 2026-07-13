@@ -1,0 +1,51 @@
+{title: Hello, Goodbye}
+{artist: The Beatles}
+{key: C}
+
+{start_of_verse: Verse 1}
+{title: Hello, Goodbye}
+{artist: The Beatles}
+{key: C}
+{start_of_verse: Chords}
+[Dm/F]  [C]  [G]  [Am]  [F/G]  [C/B]  [Am/G]  [F]  [Ab]  [Cm]  [D7]
+{end_of_verse}
+@bar=1  You say yes,  I say no
+@bar=3  You say stop  and  I say go  go go,  oh  no
+@bar=9  You say  good-bye  and I say hel-lo
+@bar=13  Hel-lo  hel-lo
+@bar=17  I don't  know why you say  good-bye,  I say hel-lo
+@bar=28  Hel-lo  hel-lo
+@bar=32  I don't  know why you say  good-bye,  I say hel-lo
+I say high,  you say low
+@bar=45  You say why  and  I say I  don't know,  oh  no
+@bar=47  You say  good-bye  and I say hel-lo
+@bar=51  Hel-lo  hel-lo
+@bar=54  I don't  know why you say  good-bye,  I say hel-lo
+@bar=66  Hel-lo  hel-lo
+@bar=69  I don't  know why you say  good-bye,  I say hel-lo
+@bar=73  Why why why why why  why  do you say  good-bye  good-bye,      oh  no?
+You say  good-bye  and I say hel-lo
+Hel-lo  hel-lo
+@bar=76  I don't  know why you say  good-bye,  I say hel-lo
+Hel-lo  hel-lo
+I don't  know why you say  good-bye,  I say hel-lo
+You say yes  I say no
+You say stop  and I say go  go go,  oh
+Oh  no
+You say  good-bye  and I say hel-lo
+Hel-lo  hel-lo
+I don't  know why you say  good-bye,  I say hel-lo
+Hel-lo  hel-lo
+I don't  know why you say  good-bye,  I say hel-lo
+Hel-lo  hel-lo
+I don't  know why you say  good-bye, I say hel-lo
+@bar=81  Hel-lo
+@bar=83  He-la he  -ba hel-lo-a
+@bar=85  He-la he  -ba hel-lo-a, cha cha cha
+@bar=88  He-la he  -ba hel-lo-a,
+@bar=90  He-la he  -ba hel-lo-a, he  -la
+@bar=93  He-la he  -ba hel-lo-a, cha cha cha
+@bar=102  He  -la he  -ba hel-lo-a, wo-o-o
+He  -la he  -ba hel-lo-a,
+{end_of_verse}
+

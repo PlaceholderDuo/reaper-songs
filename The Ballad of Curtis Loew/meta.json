@@ -1,0 +1,65 @@
+{
+  "title": "The Ballad of Curtis Loew",
+  "artist": "Lynyrd Skynyrd",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 337,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Well I used to wake the mornin'"
+    },
+    {
+      "bar": 105,
+      "text": "Play me a song Curtis Loew , Curtis Loew"
+    },
+    {
+      "bar": 145,
+      "text": "He looked to be sixty"
+    },
+    {
+      "bar": 185,
+      "text": "Play me a song Curtis Loew , Curtis Loew"
+    },
+    {
+      "bar": 225,
+      "text": "E"
+    },
+    {
+      "bar": 233,
+      "text": "Bridge 1"
+    },
+    {
+      "bar": 241,
+      "text": "On the day old Curtis died"
+    },
+    {
+      "bar": 281,
+      "text": "Play me a song Curtis Loew , hey Curtis Loew"
+    },
+    {
+      "bar": 321,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

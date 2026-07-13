@@ -1,0 +1,29 @@
+{
+  "title": "YOU CHORDS (ver 2)",
+  "artist": "Chris Young",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "It's 100% correct! Enjoy! :)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Don't Stop Believin'",
+  "artist": "Journey",
+  "bpm": 148,
+  "key": "E",
+  "duration_bars": 128,
+  "time_sig": [4, 4],
+  "snapshot_id": 4,
+  "notes": "High range — Steve Perry style. Keys-forward arrangement. Piano intro is the hook.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎹 Piano intro" },
+    { "bar": 9,  "text": "Just a small town girl..." },
+    { "bar": 17, "text": "A singer in a smoky room..." },
+    { "bar": 25, "text": "Strangers waiting up and down the boulevard..." },
+    { "bar": 41, "text": "Don't stop believin'..." },
+    { "bar": 57, "text": "🎸 Solo / buildup" },
+    { "bar": 73, "text": "Don't stop believin'..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 4 }
+  ]
+}

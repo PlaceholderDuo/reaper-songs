@@ -1,0 +1,57 @@
+{
+  "title": "OFFICIAL PRIDE AND JOY TABS",
+  "artist": "Stevie Ray Vaughan & Double Trouble",
+  "bpm": 120,
+  "key": "Eb",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 137,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G#"
+    },
+    {
+      "bar": 9,
+      "text": "D#"
+    },
+    {
+      "bar": 29,
+      "text": "Yeah I love my baby, heart and soul"
+    },
+    {
+      "bar": 49,
+      "text": "D#"
+    },
+    {
+      "bar": 69,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 77,
+      "text": "D#"
+    },
+    {
+      "bar": 101,
+      "text": "D#"
+    },
+    {
+      "bar": 121,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

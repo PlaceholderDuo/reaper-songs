@@ -1,0 +1,46 @@
+{
+  "ug_tab_id": "193863",
+  "title": "Valerie",
+  "artist": "Steve Winwood",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 157,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Valerie by Steve Winwood"
+    },
+    {
+      "bar": 9,
+      "text": "|    ||           |      |        |             |"
+    },
+    {
+      "bar": 33,
+      "text": "Now she can't be that warm"
+    },
+    {
+      "bar": 73,
+      "text": "No they can't be that warm"
+    },
+    {
+      "bar": 117,
+      "text": "Now she can't be that warm"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

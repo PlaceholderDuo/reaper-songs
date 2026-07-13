@@ -1,0 +1,34 @@
+{
+  "ug_tab_id": "3015878",
+  "title": "Bad, Bad Leroy Brown",
+  "artist": "Jim Croce",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "",
+  "duration_bars": 25,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 2 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Verse 1"
+    },
+    {
+      "bar": 9,
+      "text": "Chords"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

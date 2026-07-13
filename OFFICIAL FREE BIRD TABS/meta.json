@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL FREE BIRD TABS",
+  "artist": "Lynyrd Skynyrd",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G D/F# Em F"
+    },
+    {
+      "bar": 9,
+      "text": "G D/F# Em F"
+    },
+    {
+      "bar": 17,
+      "text": "G     D/F#           Em"
+    },
+    {
+      "bar": 69,
+      "text": "Oh. and this bird you can not change"
+    },
+    {
+      "bar": 81,
+      "text": "G D/F# Em F"
+    },
+    {
+      "bar": 89,
+      "text": "G          D/F#                      Em"
+    },
+    {
+      "bar": 141,
+      "text": "Oh, and this bird you can not change"
+    },
+    {
+      "bar": 157,
+      "text": "Lord, I can't change"
+    },
+    {
+      "bar": 165,
+      "text": "Solo 1"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

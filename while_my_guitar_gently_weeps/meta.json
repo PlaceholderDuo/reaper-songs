@@ -1,0 +1,22 @@
+{
+  "title": "While My Guitar Gently Weeps",
+  "artist": "The Beatles",
+  "bpm": 110,
+  "key": "Em",
+  "duration_bars": 128,
+  "time_sig": [4, 4],
+  "snapshot_id": 20,
+  "notes": "Colorful strummed acoustic intro. Why Christene sounds like Eric, use heavy Dumble accent and piano-driven melody.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Acoustic intro" },
+    { "bar": 9,  "text": "Why is it no one is around..." },
+    { "bar": 17, "text": "Well, I am here for you..." },
+    { "bar": 25, "text": "But we are two worlds..." },
+    { "bar": 33, "text": "🎸 Acoustic solo" },
+    { "bar": 73, "text": "Come on, George..." },
+    { "bar": 89, "text": "Why I choose..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 20 }
+  ]
+}

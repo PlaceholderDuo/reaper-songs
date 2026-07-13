@@ -1,0 +1,22 @@
+{
+  "title": "Long As I Can See the Light",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 108,
+  "key": "G",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 11,
+  "notes": "Taut straight-ahead rock. Strong Fredsville riff. Vocals straight from the gut.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro (riff)" },
+    { "bar": 9,  "text": "Long as I can see the light..." },
+    { "bar": 17, "text": "Long as the rivers flow..." },
+    { "bar": 25, "text": "Going down to the river..." },
+    { "bar": 33, "text": "🎸 Solo" },
+    { "bar": 57, "text": "And I won't be home late..." },
+    { "bar": 73, "text": "Long as I can see the light..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 11 }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "title": "Fins",
+  "artist": "Jimmy Buffett",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 221,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Fins"
+    },
+    {
+      "bar": 13,
+      "text": "E under main riff"
+    },
+    {
+      "bar": 21,
+      "text": "She came down from Cincinnati"
+    },
+    {
+      "bar": 53,
+      "text": "Can't you feel 'em circlin', honey"
+    },
+    {
+      "bar": 93,
+      "text": "She's saving up all of her money"
+    },
+    {
+      "bar": 125,
+      "text": "Can't you feel 'em circlin', honey"
+    },
+    {
+      "bar": 141,
+      "text": "Repeat A B E progression x 3"
+    },
+    {
+      "bar": 149,
+      "text": "Sailed off to antigua"
+    },
+    {
+      "bar": 181,
+      "text": "Can't you feel 'em circlin', honey"
+    },
+    {
+      "bar": 205,
+      "text": "E under main riff"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1843620",
+  "tuning": "E A D G B E",
+  "difficulty": "intermediate"
+}

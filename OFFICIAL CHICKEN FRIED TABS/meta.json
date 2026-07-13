@@ -1,0 +1,57 @@
+{
+  "title": "OFFICIAL CHICKEN FRIED TABS",
+  "artist": "Zac Brown Band",
+  "bpm": 120,
+  "key": "F#",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 349,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "You know I like my chicken fried"
+    },
+    {
+      "bar": 9,
+      "text": "D"
+    },
+    {
+      "bar": 29,
+      "text": "G"
+    },
+    {
+      "bar": 37,
+      "text": "Well I was raised up be neath the shade of a Georgia pine"
+    },
+    {
+      "bar": 69,
+      "text": "D"
+    },
+    {
+      "bar": 117,
+      "text": "Its funny how it's the little things in life that mean the most"
+    },
+    {
+      "bar": 145,
+      "text": "D"
+    },
+    {
+      "bar": 193,
+      "text": "G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

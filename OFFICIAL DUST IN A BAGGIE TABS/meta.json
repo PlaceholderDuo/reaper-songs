@@ -1,0 +1,53 @@
+{
+  "title": "OFFICIAL DUST IN A BAGGIE TABS",
+  "artist": "Billy Strings",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 133,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I ain't slept in seven days, haven't ate in three"
+    },
+    {
+      "bar": 17,
+      "text": "This life of sin has got me in"
+    },
+    {
+      "bar": 41,
+      "text": "Well if I would have listened to what mom and papa said"
+    },
+    {
+      "bar": 57,
+      "text": "This life of sin has got me in"
+    },
+    {
+      "bar": 81,
+      "text": "Sometimes I sit and wonder where my little life went wrong"
+    },
+    {
+      "bar": 97,
+      "text": "This life of sin has got me in"
+    },
+    {
+      "bar": 113,
+      "text": "I used my only phone call to contact my daddy"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

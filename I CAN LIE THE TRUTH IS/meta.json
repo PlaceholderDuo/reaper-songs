@@ -1,0 +1,54 @@
+{
+  "title": "I CAN LIE THE TRUTH IS",
+  "artist": "Kameron Marlowe",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 165,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "SONG:   I CAN LIE (THE TRUTH IS)"
+    },
+    {
+      "bar": 33,
+      "text": "NONE"
+    },
+    {
+      "bar": 41,
+      "text": "(E)      A"
+    },
+    {
+      "bar": 77,
+      "text": "I can lie down beside you with nothin' but leavin' on my mind"
+    },
+    {
+      "bar": 93,
+      "text": "We're a walkin' contradiction, just look at the two of us"
+    },
+    {
+      "bar": 121,
+      "text": "Yeah, I can lie down beside you with nothin' but leavin' on my mind"
+    },
+    {
+      "bar": 137,
+      "text": "Yeah, I can lie down beside you with nothin' but leavin' on my mi-i-i-ind"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "4813997",
+  "tuning": "E A D G B E",
+  "capo": "2",
+  "difficulty": "beginner"
+}

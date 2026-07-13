@@ -1,0 +1,54 @@
+{
+  "title": "LOOKIN OUT MY BACK DOOR",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 121,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Just got home from Illinois lock the front door oh boy!"
+    },
+    {
+      "bar": 25,
+      "text": "There's a giant doing cartwheels, a statue wearin' high heels."
+    },
+    {
+      "bar": 41,
+      "text": "Tambourines and elephants are playing in the band."
+    },
+    {
+      "bar": 65,
+      "text": "Tambourines and elephants are playing in the band."
+    },
+    {
+      "bar": 85,
+      "text": "Bridge 1"
+    },
+    {
+      "bar": 93,
+      "text": "Forward troubles Illinois, lock the front door oh boy!"
+    },
+    {
+      "bar": 101,
+      "text": "Bother me tomorrow, today, I'll buy no sorrow."
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

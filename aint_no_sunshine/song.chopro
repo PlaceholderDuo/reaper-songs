@@ -1,0 +1,31 @@
+{title: Ain't No Sunshine}
+{artist: Bill Withers}
+{key: F}
+
+{start_of_verse: Intro 1}
+Intro
+{end_of_verse}
+
+{start_of_verse: Ain't no sunshine when she's gone... 1}
+@bar=1  Ain't no sunshine when she's gone...
+{end_of_verse}
+
+{start_of_verse: And she's always gone too long... 2}
+@bar=7  And she's always gone too long...
+{end_of_verse}
+
+{start_of_verse: And this is a song I swore... 3}
+And this is a song I swore...
+{end_of_verse}
+
+{start_of_verse: Smooth soulful solo 1}
+Smooth soulful solo
+{end_of_verse}
+
+{start_of_verse: From the ground up... 4}
+From the ground up...
+{end_of_verse}
+
+{start_of_verse: To the moon... 5}
+To the moon...
+{end_of_verse}

@@ -1,0 +1,58 @@
+{
+  "title": "Give Me One Reason",
+  "artist": "Tracy Chapman",
+  "bpm": 120,
+  "key": "F#",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 301,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "F#"
+    },
+    {
+      "bar": 9,
+      "text": "F#"
+    },
+    {
+      "bar": 45,
+      "text": "F#"
+    },
+    {
+      "bar": 81,
+      "text": "F#"
+    },
+    {
+      "bar": 125,
+      "text": "F#"
+    },
+    {
+      "bar": 169,
+      "text": "F#"
+    },
+    {
+      "bar": 205,
+      "text": "F#"
+    },
+    {
+      "bar": 253,
+      "text": "F#"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2582826"
+}

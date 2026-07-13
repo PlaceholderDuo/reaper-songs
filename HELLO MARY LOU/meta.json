@@ -1,0 +1,53 @@
+{
+  "title": "HELLO MARY LOU",
+  "artist": "The Statler Brothers",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "Intermediate",
+  "duration_bars": 197,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Hello Mary Lou (Goodbye Heart)"
+    },
+    {
+      "bar": 13,
+      "text": "G"
+    },
+    {
+      "bar": 21,
+      "text": "G"
+    },
+    {
+      "bar": 65,
+      "text": "I said Hello Mary Lou, (goodbye heart) goodbye heart"
+    },
+    {
+      "bar": 85,
+      "text": "G"
+    },
+    {
+      "bar": 129,
+      "text": "I said Hello Mary Lou, (goodbye heart) goodbye heart"
+    },
+    {
+      "bar": 161,
+      "text": "I said Hello Mary Lou, (goodbye heart) goodbye heart"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

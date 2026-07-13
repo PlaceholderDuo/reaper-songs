@@ -1,0 +1,65 @@
+{
+  "title": "WHAT THE COWGIRLS DO",
+  "artist": "Vince Gill",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 317,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "* starred chords are strummed and then muted."
+    },
+    {
+      "bar": 9,
+      "text": "| C  F | F    |"
+    },
+    {
+      "bar": 25,
+      "text": "C"
+    },
+    {
+      "bar": 57,
+      "text": "I love it when they let their hair down"
+    },
+    {
+      "bar": 77,
+      "text": "C"
+    },
+    {
+      "bar": 109,
+      "text": "I love it when they let their hair down"
+    },
+    {
+      "bar": 129,
+      "text": "| C    | C     |"
+    },
+    {
+      "bar": 161,
+      "text": "C"
+    },
+    {
+      "bar": 193,
+      "text": "I love it when they let their hair down"
+    },
+    {
+      "bar": 225,
+      "text": "What the cowgirls do (What the cowgirls do)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

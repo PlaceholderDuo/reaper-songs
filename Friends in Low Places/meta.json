@@ -1,0 +1,54 @@
+{
+  "title": "Friends in Low Places",
+  "artist": "Garth Brooks",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 373,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A A#dim7"
+    },
+    {
+      "bar": 9,
+      "text": "Bm E         A                  A#dim7"
+    },
+    {
+      "bar": 65,
+      "text": "A"
+    },
+    {
+      "bar": 117,
+      "text": "A Bm E A        A                    A#dim7"
+    },
+    {
+      "bar": 173,
+      "text": "A"
+    },
+    {
+      "bar": 225,
+      "text": "A"
+    },
+    {
+      "bar": 277,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2423303"
+}

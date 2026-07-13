@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL RIGHT WHERE I NEED TO BE TABS",
+  "artist": "Gary Allan",
+  "bpm": 120,
+  "key": "Ab",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 141,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Bridge 1"
+    },
+    {
+      "bar": 17,
+      "text": "There's a plane flyin' outta here tonight:"
+    },
+    {
+      "bar": 33,
+      "text": "Lately I've been on the road more than I've been home."
+    },
+    {
+      "bar": 49,
+      "text": "Where when I hear her I can see her,"
+    },
+    {
+      "bar": 77,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 85,
+      "text": "There's a plane flyin' outta here tonight,"
+    },
+    {
+      "bar": 101,
+      "text": "Where when I hear her I can see her,"
+    },
+    {
+      "bar": 125,
+      "text": "Yeah, that's right where I need to be."
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

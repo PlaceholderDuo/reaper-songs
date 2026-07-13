@@ -1,0 +1,61 @@
+{
+  "title": "Feeling Alright",
+  "artist": "Joe Cocker",
+  "bpm": 120,
+  "key": "C",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "F"
+    },
+    {
+      "bar": 9,
+      "text": "Seems I've got to have a change of scene"
+    },
+    {
+      "bar": 41,
+      "text": "I'm not feelin' too good myself"
+    },
+    {
+      "bar": 65,
+      "text": "Well boy you sure took me for one big ride"
+    },
+    {
+      "bar": 97,
+      "text": "I'm not feelin' too good myself"
+    },
+    {
+      "bar": 121,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 129,
+      "text": "Hmmm, don't you get to lost in all I say"
+    },
+    {
+      "bar": 161,
+      "text": "I'm not feelin' too good myself"
+    },
+    {
+      "bar": 209,
+      "text": "F7"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

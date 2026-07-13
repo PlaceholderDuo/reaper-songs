@@ -1,0 +1,54 @@
+{
+  "title": "BABY LIKES TO ROCK IT",
+  "artist": "The Tractors",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "Beginner",
+  "duration_bars": 293,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Baby baby likes to rock it like a boogie woogie choo choo train"
+    },
+    {
+      "bar": 9,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 17,
+      "text": "Ahhhh rock it, well.... loo ee looee looee loo aloo ow.."
+    },
+    {
+      "bar": 81,
+      "text": "A"
+    },
+    {
+      "bar": 133,
+      "text": "A"
+    },
+    {
+      "bar": 181,
+      "text": "A"
+    },
+    {
+      "bar": 233,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2385937"
+}

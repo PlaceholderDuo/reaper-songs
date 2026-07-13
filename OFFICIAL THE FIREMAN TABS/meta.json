@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL THE FIREMAN TABS",
+  "artist": "George Strait",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 221,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Hey, they call me the fireman, that's my name"
+    },
+    {
+      "bar": 9,
+      "text": "Makin' my rounds all over town"
+    },
+    {
+      "bar": 41,
+      "text": "A"
+    },
+    {
+      "bar": 85,
+      "text": "They call me the fireman, that's my name"
+    },
+    {
+      "bar": 121,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 129,
+      "text": "A"
+    },
+    {
+      "bar": 137,
+      "text": "I've got fireengine, red tbird automobile"
+    },
+    {
+      "bar": 169,
+      "text": "They call me the fireman, that's my name"
+    },
+    {
+      "bar": 205,
+      "text": "They call me the fireman, that's my name"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Voodoo Child Slight Return",
+  "artist": "Jimi Hendrix",
+  "bpm": 120,
+  "key": "Eb",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Well, I stand up next to a mountain"
+    },
+    {
+      "bar": 25,
+      "text": "Db7"
+    },
+    {
+      "bar": 53,
+      "text": "Lord knows I'm a voodoo child, baby"
+    },
+    {
+      "bar": 61,
+      "text": "Eb"
+    },
+    {
+      "bar": 69,
+      "text": "Eb"
+    },
+    {
+      "bar": 93,
+      "text": "Db7"
+    },
+    {
+      "bar": 121,
+      "text": "B7"
+    },
+    {
+      "bar": 133,
+      "text": "Eb"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

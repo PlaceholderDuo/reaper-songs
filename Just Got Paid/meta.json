@@ -1,0 +1,54 @@
+{
+  "title": "Just Got Paid",
+  "artist": "ZZ Top",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E B E G# B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 145,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "E5"
+    },
+    {
+      "bar": 41,
+      "text": "E5"
+    },
+    {
+      "bar": 81,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 89,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 97,
+      "text": "E5"
+    },
+    {
+      "bar": 129,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2626044"
+}

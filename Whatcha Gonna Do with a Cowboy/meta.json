@@ -1,0 +1,37 @@
+{
+  "title": "Whatcha Gonna Do with a Cowboy",
+  "artist": "Chris LeDoux",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 185,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 3 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Chris Ledoux"
+    },
+    {
+      "bar": 57,
+      "text": "Cause whatcha gonna do with a cowboy"
+    },
+    {
+      "bar": 133,
+      "text": "Cause whatcha gonna do with a cowboy"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

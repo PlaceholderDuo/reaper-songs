@@ -1,0 +1,15 @@
+{title: Sweet Home Chicago}
+{artist: Robert Johnson / Traditional Blues}
+{key: E}
+
+{start_of_verse: Oh, baby don't you want to go... 1}
+@bar=4  Oh, baby don't you want to go...
+{end_of_verse}
+
+{start_of_verse: Back to the land of California... 2}
+@bar=14  Back to the land of California...
+{end_of_verse}
+
+{start_of_verse: Oh, baby don't you want to go... 3}
+@bar=19  Oh, baby don't you want to go...
+{end_of_verse}

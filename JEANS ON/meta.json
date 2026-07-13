@@ -1,0 +1,37 @@
+{
+  "title": "JEANS ON",
+  "artist": "Keith Urban",
+  "bpm": 120,
+  "key": "",
+  "tuning": "",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 169,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 3 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "When I wake up in the mornin' light,"
+    },
+    {
+      "bar": 105,
+      "text": "You and me, we'll go motorbike ridin' in the sun"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

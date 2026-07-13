@@ -1,0 +1,45 @@
+{
+  "title": "Superstition",
+  "artist": "Stevie Wonder",
+  "bpm": 120,
+  "key": "Ebm",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 169,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Ebm7"
+    },
+    {
+      "bar": 37,
+      "text": "When you believe in things that you don't understand,"
+    },
+    {
+      "bar": 85,
+      "text": "When you believe in things that you don't understand,"
+    },
+    {
+      "bar": 101,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 141,
+      "text": "When you believe in things that you don't understand,"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

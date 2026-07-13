@@ -1,0 +1,61 @@
+{
+  "title": "Summer of 69",
+  "artist": "Bryan Adams",
+  "bpm": 139,
+  "key": "D",
+  "duration_bars": 128,
+  "time_sig": [
+    4,
+    4
+  ],
+  "snapshot_id": 7,
+  "notes": "Big intro. Full energy. Watch ending transition.",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "🎸 Intro"
+    },
+    {
+      "bar": 9,
+      "text": "I got my first real six-string..."
+    },
+    {
+      "bar": 17,
+      "text": "Standin' on your mama's porch..."
+    },
+    {
+      "bar": 25,
+      "text": "Oh, when I look back now..."
+    },
+    {
+      "bar": 41,
+      "text": "Those were the best days of my life..."
+    },
+    {
+      "bar": 57,
+      "text": "🎸 Solo"
+    },
+    {
+      "bar": 73,
+      "text": "Me and some guys from school..."
+    },
+    {
+      "bar": 89,
+      "text": "Ain't no use in complainin'..."
+    },
+    {
+      "bar": 97,
+      "text": "Yeah, them were the best days of my life..."
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 7
+    }
+  ],
+  "ug_tab_id": "1960235",
+  "tuning": "E A D G B E"
+}

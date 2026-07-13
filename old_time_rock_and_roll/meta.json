@@ -1,0 +1,22 @@
+{
+  "title": "Old Time Rock & Roll",
+  "artist": "Bob Seger",
+  "bpm": 122,
+  "key": "G",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 2,
+  "notes": "Crowd pleaser. Strong backbeat. Keep vocal raspy.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro" },
+    { "bar": 5,  "text": "Just take those old records off the shelf..." },
+    { "bar": 13, "text": "Still like that old time rock and roll..." },
+    { "bar": 21, "text": "Won't go to hear 'em play a tango..." },
+    { "bar": 29, "text": "Still like that old time rock and roll..." },
+    { "bar": 45, "text": "🎸 Solo" },
+    { "bar": 61, "text": "Still like that old time rock and roll..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 2 }
+  ]
+}

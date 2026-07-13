@@ -1,0 +1,61 @@
+{
+  "title": "SITTIN ON THE DOCK OF THE BAY",
+  "artist": "Otis Redding",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 137,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G"
+    },
+    {
+      "bar": 9,
+      "text": "Sittin' in the mornin' sun"
+    },
+    {
+      "bar": 25,
+      "text": "I'm sittin' on the dock of bay"
+    },
+    {
+      "bar": 41,
+      "text": "I left my home in Georgia"
+    },
+    {
+      "bar": 57,
+      "text": "I'm just come sittin' on the dock of bay"
+    },
+    {
+      "bar": 73,
+      "text": "Looks like nothin's gonna change"
+    },
+    {
+      "bar": 89,
+      "text": "Sittin' here restin' my bones"
+    },
+    {
+      "bar": 105,
+      "text": "Now I'm just a sit at the dock of bay"
+    },
+    {
+      "bar": 121,
+      "text": "G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1088518",
+  "tuning": "E A D G B E",
+  "difficulty": "novice"
+}

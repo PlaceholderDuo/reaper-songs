@@ -1,0 +1,29 @@
+{
+  "title": "WHAT ABOUT NOW",
+  "artist": "Lonestar",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "What about now"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "199282",
+  "tuning": "E A D G B E",
+  "difficulty": "intermediate"
+}

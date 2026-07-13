@@ -1,0 +1,65 @@
+{
+  "title": "Neon Moon",
+  "artist": "Brooks & Dunn",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 293,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Asus2"
+    },
+    {
+      "bar": 9,
+      "text": "Asus2"
+    },
+    {
+      "bar": 29,
+      "text": "Asus2"
+    },
+    {
+      "bar": 65,
+      "text": "If you lose your one and only"
+    },
+    {
+      "bar": 85,
+      "text": "Asus2"
+    },
+    {
+      "bar": 105,
+      "text": "Asus2"
+    },
+    {
+      "bar": 141,
+      "text": "Oh, If you lose your one and only"
+    },
+    {
+      "bar": 161,
+      "text": "Asus2 D Asus2"
+    },
+    {
+      "bar": 169,
+      "text": "Asus2"
+    },
+    {
+      "bar": 217,
+      "text": "Oh, if you lose your one and only"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

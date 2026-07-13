@@ -1,0 +1,49 @@
+{
+  "title": "THE THRILL IS GONE",
+  "artist": "B.B. King",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 105,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Gmaj7 F#7 Bm Bm7 Bm"
+    },
+    {
+      "bar": 9,
+      "text": "The thrill is gone, the thrill is gone away"
+    },
+    {
+      "bar": 25,
+      "text": "The thrill is gone, it's gone away from me"
+    },
+    {
+      "bar": 49,
+      "text": "The thrill is gone, it's gone away for good"
+    },
+    {
+      "bar": 65,
+      "text": "You know I’m free, free now baby, I’m free from your spell"
+    },
+    {
+      "bar": 81,
+      "text": "Gmaj7 F#7 Bm Bm7 Bm"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

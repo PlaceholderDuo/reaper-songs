@@ -1,0 +1,65 @@
+{
+  "title": "Born Under a Bad Sign",
+  "artist": "Albert King",
+  "bpm": 120,
+  "key": "C#",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 145,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "C#7"
+    },
+    {
+      "bar": 9,
+      "text": "C#7"
+    },
+    {
+      "bar": 25,
+      "text": "C#7"
+    },
+    {
+      "bar": 37,
+      "text": "C#7"
+    },
+    {
+      "bar": 53,
+      "text": "C#7"
+    },
+    {
+      "bar": 65,
+      "text": "C#7"
+    },
+    {
+      "bar": 85,
+      "text": "You know, if it wasn't for bad luck I wouldn't have no kind of luck"
+    },
+    {
+      "bar": 93,
+      "text": "C#7"
+    },
+    {
+      "bar": 105,
+      "text": "C#7"
+    },
+    {
+      "bar": 121,
+      "text": "C#7"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Miss You",
+  "artist": "The Rolling Stones",
+  "bpm": 120,
+  "key": "Am",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 445,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Am7"
+    },
+    {
+      "bar": 9,
+      "text": "Am7"
+    },
+    {
+      "bar": 49,
+      "text": "Am7"
+    },
+    {
+      "bar": 89,
+      "text": "Am7"
+    },
+    {
+      "bar": 173,
+      "text": "Am7"
+    },
+    {
+      "bar": 213,
+      "text": "Oh everybody waits so long"
+    },
+    {
+      "bar": 229,
+      "text": "Am7"
+    },
+    {
+      "bar": 277,
+      "text": "Am7"
+    },
+    {
+      "bar": 325,
+      "text": "Its just you and no one else"
+    },
+    {
+      "bar": 361,
+      "text": "Am7"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2580051"
+}

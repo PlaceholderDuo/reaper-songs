@@ -1,0 +1,22 @@
+{
+  "title": "Highway to Hell",
+  "artist": "AC/DC",
+  "bpm": 116,
+  "key": "A",
+  "duration_bars": 128,
+  "time_sig": [4, 4],
+  "snapshot_id": 1,
+  "notes": "Bon Scott open-throat style. Big strumming energy on intro riff.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro" },
+    { "bar": 9,  "text": "Living easy, living free..." },
+    { "bar": 17, "text": "No stop signs, speed limit..." },
+    { "bar": 25, "text": "Hey Satan! (Highway to Hell)" },
+    { "bar": 41, "text": "I'm on the highway to hell..." },
+    { "bar": 57, "text": "🎸 Solo" },
+    { "bar": 73, "text": "I'm on the highway to hell..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 1 }
+  ]
+}

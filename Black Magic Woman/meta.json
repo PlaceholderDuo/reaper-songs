@@ -1,0 +1,20 @@
+{
+  "title": "Black Magic Woman",
+  "artist": "Santana",
+  "bpm": 112,
+  "key": "Dm",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 8,
+  "notes": "Latin groove. Clean arpeggios in verse. Solo with overdrive.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro" },
+    { "bar": 9,  "text": "Got a black magic woman..." },
+    { "bar": 17, "text": "Got a black magic woman..." },
+    { "bar": 33, "text": "🎸 Solo" },
+    { "bar": 65, "text": "Got a black magic woman..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 8 }
+  ]
+}

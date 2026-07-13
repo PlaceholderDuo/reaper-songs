@@ -1,0 +1,61 @@
+{
+  "title": "Heartache Medication",
+  "artist": "Jon Pardi",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "Same old dive, same old end of the work week drink"
+    },
+    {
+      "bar": 25,
+      "text": "A"
+    },
+    {
+      "bar": 73,
+      "text": "Another girl, another dance to a country song"
+    },
+    {
+      "bar": 89,
+      "text": "A"
+    },
+    {
+      "bar": 129,
+      "text": "I got my heartache medication"
+    },
+    {
+      "bar": 137,
+      "text": "Bm7"
+    },
+    {
+      "bar": 169,
+      "text": "A"
+    },
+    {
+      "bar": 209,
+      "text": "Bm7"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

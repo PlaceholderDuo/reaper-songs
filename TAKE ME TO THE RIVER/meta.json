@@ -1,0 +1,30 @@
+{
+  "title": "TAKE ME TO THE RIVER",
+  "artist": "Al Green",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 389,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "-----------------------------------------------------------------------------"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1689074"
+}

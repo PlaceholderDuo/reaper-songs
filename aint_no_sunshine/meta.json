@@ -1,0 +1,22 @@
+{
+  "title": "Ain't No Sunshine",
+  "artist": "Bill Withers",
+  "bpm": 96,
+  "key": "F",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 19,
+  "notes": "Soulful so-distribution. Allowing hidden nicely structured sting laying low.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎤 Intro" },
+    { "bar": 9,  "text": "Ain't no sunshine when she's gone..." },
+    { "bar": 17, "text": "And she's always gone too long..." },
+    { "bar": 25, "text": "And this is a song I swore..." },
+    { "bar": 33, "text": "🎤 Smooth soulful solo" },
+    { "bar": 57, "text": "From the ground up..." },
+    { "bar": 73, "text": "To the moon..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 19 }
+  ]
+}

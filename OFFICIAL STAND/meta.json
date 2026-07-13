@@ -1,0 +1,53 @@
+{
+  "title": "OFFICIAL STAND",
+  "artist": "ME TABS by Ben E. King",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 201,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 65,
+      "text": "F#m"
+    },
+    {
+      "bar": 77,
+      "text": "A"
+    },
+    {
+      "bar": 141,
+      "text": "F#m"
+    },
+    {
+      "bar": 165,
+      "text": "F#m"
+    },
+    {
+      "bar": 185,
+      "text": "Oh oh stand stand by me stand by me"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

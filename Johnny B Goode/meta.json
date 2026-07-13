@@ -1,0 +1,62 @@
+{
+  "title": "Johnny B Goode",
+  "artist": "Chuck Berry",
+  "bpm": 120,
+  "key": "Bb",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 285,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Eb"
+    },
+    {
+      "bar": 9,
+      "text": "Bb"
+    },
+    {
+      "bar": 53,
+      "text": "Bb"
+    },
+    {
+      "bar": 97,
+      "text": "Bb"
+    },
+    {
+      "bar": 141,
+      "text": "Bb"
+    },
+    {
+      "bar": 185,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 193,
+      "text": "Bb"
+    },
+    {
+      "bar": 237,
+      "text": "Bb"
+    },
+    {
+      "bar": 269,
+      "text": "Go. Johnny B Good."
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1920905"
+}

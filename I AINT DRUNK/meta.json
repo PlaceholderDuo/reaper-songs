@@ -1,0 +1,65 @@
+{
+  "title": "I AINT DRUNK",
+  "artist": "Albert Collins",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 277,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A G G# A  x4"
+    },
+    {
+      "bar": 9,
+      "text": "Every day, baby"
+    },
+    {
+      "bar": 41,
+      "text": "D"
+    },
+    {
+      "bar": 69,
+      "text": "Come home last night"
+    },
+    {
+      "bar": 101,
+      "text": "D"
+    },
+    {
+      "bar": 137,
+      "text": "You don't the right thing"
+    },
+    {
+      "bar": 169,
+      "text": "D"
+    },
+    {
+      "bar": 197,
+      "text": "I'm gonna tip you baby"
+    },
+    {
+      "bar": 229,
+      "text": "D"
+    },
+    {
+      "bar": 257,
+      "text": "solos (over 1,4,5 blues shuffle)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

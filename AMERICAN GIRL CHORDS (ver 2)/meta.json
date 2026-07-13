@@ -1,0 +1,57 @@
+{
+  "title": "AMERICAN GIRL CHORDS (ver 2)",
+  "artist": "Tom Petty and The Heartbreakers",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 113,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "(Guitar 1:  18 bars)"
+    },
+    {
+      "bar": 13,
+      "text": "Well, she was an American girl"
+    },
+    {
+      "bar": 29,
+      "text": "After all it was a great big world"
+    },
+    {
+      "bar": 45,
+      "text": "O yeah, all right, take it easy, baby, make it last all night"
+    },
+    {
+      "bar": 53,
+      "text": "Well, it was kinda cold that night"
+    },
+    {
+      "bar": 69,
+      "text": "And for one desperate moment there"
+    },
+    {
+      "bar": 89,
+      "text": "O yeah, all right, take it easy, baby, make it last all night"
+    },
+    {
+      "bar": 97,
+      "text": "(Repeat to end)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

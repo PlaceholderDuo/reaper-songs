@@ -1,0 +1,58 @@
+{
+  "title": "HONKY TONK WOMEN",
+  "artist": "The Rolling Stones",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 109,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "The Rolling Stones - Honky Tonk Women"
+    },
+    {
+      "bar": 9,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 17,
+      "text": "I met a gin-soaked barroom queen in Memphis"
+    },
+    {
+      "bar": 33,
+      "text": "It's the ho-oooo-nky tonk women"
+    },
+    {
+      "bar": 41,
+      "text": "I laid a divorcee in New York City"
+    },
+    {
+      "bar": 57,
+      "text": "It's the ho-oooo-nky tonk women"
+    },
+    {
+      "bar": 65,
+      "text": "| G   | G   | C   | C   |"
+    },
+    {
+      "bar": 81,
+      "text": "It's the ho-oooo-nky tonk women"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "606390"
+}

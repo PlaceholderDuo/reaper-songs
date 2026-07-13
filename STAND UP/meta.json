@@ -1,0 +1,65 @@
+{
+  "title": "STAND UP",
+  "artist": "The Revivalists",
+  "bpm": 120,
+  "key": "F",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 349,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "From the album \"Men Amongst Mountains\" (2015)"
+    },
+    {
+      "bar": 17,
+      "text": "| Gm  F   | C  Bb   |"
+    },
+    {
+      "bar": 25,
+      "text": "Gm"
+    },
+    {
+      "bar": 73,
+      "text": "So stand up, if you’re out in the crowd"
+    },
+    {
+      "bar": 89,
+      "text": "Well I don’t know everything"
+    },
+    {
+      "bar": 121,
+      "text": "Stand up, if you’re out in the crowd"
+    },
+    {
+      "bar": 169,
+      "text": "He’s a little boy with a son and a daughter"
+    },
+    {
+      "bar": 241,
+      "text": "And now we’re seven hundred billion strong"
+    },
+    {
+      "bar": 269,
+      "text": "Stand up, if you’re out in the crowd"
+    },
+    {
+      "bar": 301,
+      "text": "| Gm      | F       | C       | Bb       |"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

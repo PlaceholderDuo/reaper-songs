@@ -1,0 +1,29 @@
+{
+  "title": "IF I COULD MAKE A LIVING",
+  "artist": "Clay Walker",
+  "bpm": 120,
+  "key": "F",
+  "duration_bars": 189,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "If I could make a living - Clay Walker"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1805836",
+  "tuning": "E A D G B E",
+  "difficulty": "intermediate"
+}

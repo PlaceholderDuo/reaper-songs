@@ -1,0 +1,61 @@
+{
+  "title": "Im on Fire",
+  "artist": "Bruce Springsteen",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 25,
+      "text": "Hooo... I'm on fire"
+    },
+    {
+      "bar": 33,
+      "text": "E"
+    },
+    {
+      "bar": 57,
+      "text": "Hooo... I'm on fire"
+    },
+    {
+      "bar": 69,
+      "text": "E"
+    },
+    {
+      "bar": 85,
+      "text": "E"
+    },
+    {
+      "bar": 101,
+      "text": "Hooo... I'm on fire"
+    },
+    {
+      "bar": 113,
+      "text": "Hooo"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

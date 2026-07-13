@@ -1,0 +1,54 @@
+{
+  "title": "Something Like Olivia",
+  "artist": "John Mayer",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 217,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G"
+    },
+    {
+      "bar": 9,
+      "text": "G"
+    },
+    {
+      "bar": 49,
+      "text": "G"
+    },
+    {
+      "bar": 81,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 89,
+      "text": "G"
+    },
+    {
+      "bar": 121,
+      "text": "G"
+    },
+    {
+      "bar": 161,
+      "text": "Something like Olivia"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2636106"
+}

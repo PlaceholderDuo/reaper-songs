@@ -1,0 +1,74 @@
+{
+  "title": "Mary Janes Last Dance",
+  "artist": "Tom Petty And The Heartbreakers",
+  "bpm": 120,
+  "key": "Am",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "beginner",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 12 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Am G Dsus2 Am Am G Dsus2 Am"
+    },
+    {
+      "bar": 9,
+      "text": "Am G Dsus2 Am"
+    },
+    {
+      "bar": 17,
+      "text": "Dsus2 Am   Am              G"
+    },
+    {
+      "bar": 41,
+      "text": "Well, she moved down here at the age of eighteen"
+    },
+    {
+      "bar": 65,
+      "text": "Em"
+    },
+    {
+      "bar": 97,
+      "text": "Well, I don't know, but I've been told"
+    },
+    {
+      "bar": 129,
+      "text": "Em"
+    },
+    {
+      "bar": 157,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 165,
+      "text": "Solo 2"
+    },
+    {
+      "bar": 173,
+      "text": "There's pigeons down on market square"
+    },
+    {
+      "bar": 205,
+      "text": "Em"
+    },
+    {
+      "bar": 233,
+      "text": "Outro 1"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "205804"
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Amie",
+  "artist": "Pure Prairie League",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 237,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 14 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 17,
+      "text": "I can see why you think you belong to me"
+    },
+    {
+      "bar": 25,
+      "text": "But now your off with someone else and I'm alone"
+    },
+    {
+      "bar": 33,
+      "text": "Amie what you want to do?"
+    },
+    {
+      "bar": 49,
+      "text": "Don't you think the time is right for us to find"
+    },
+    {
+      "bar": 65,
+      "text": "Which way we should turn together or alone"
+    },
+    {
+      "bar": 77,
+      "text": "Amie what you want to do?"
+    },
+    {
+      "bar": 93,
+      "text": "Well now"
+    },
+    {
+      "bar": 101,
+      "text": "Amie what you want to do?"
+    },
+    {
+      "bar": 117,
+      "text": "Now it's come to what you want you've had your way"
+    },
+    {
+      "bar": 133,
+      "text": "That I don't know if it's you or if it's me"
+    },
+    {
+      "bar": 145,
+      "text": "Amie what you want to do?"
+    },
+    {
+      "bar": 185,
+      "text": "A                          A7sus4        Dadd9/A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2662737"
+}

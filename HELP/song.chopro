@@ -1,0 +1,65 @@
+{title: HELP}
+{artist: The Beatles}
+{key: A}
+
+{start_of_verse: Verse 1}
+@bar=1  Help!
+(Lennon/McCartney)
+The Beatles
+@bar=4  Help! (1965)
+A6  x02222
+{end_of_verse}
+
+{start_of_verse: Intro 1}
+Bm                Bm/A
+Help! I need somebody
+G                 G/F#
+Help! Not just anybody
+E
+Help! You know I need someone,
+A
+@bar=8  Help!
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+[A]When [C#m]I [F#m]was younger, so much younger than today,
+[D]I [G]never [A]needed anybody's help in any way.
+@bar=12  [C#m]But [F#m]now those days are gone I'm not so self-assured,
+@bar=13  [D]Now [G]I [A]find I've changed my mind, I've opened up the doors.
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+Bm                                 Bm/A    G                            G/F#
+@bar=16  Help me if you can I'm feeling down, and I do appreciate you being 'round.
+@bar=21  [E]Help [A]me get my feet back on the ground, won't you please please help me.
+{end_of_chorus}
+
+{start_of_verse: Verse 3}
+@bar=26  [C#m]And [F#m]now my life has changed in oh so many ways,
+@bar=28  [D]My [G]independence [A]seemed to vanish in the haze.
+@bar=31  [C#m]But [F#m]every now and then I feel so insecure,
+@bar=33  [D]I [G]know [A]that I just need you like I've never done before.
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+Bm                                 Bm/A    G                            G/F#
+@bar=36  Help me if you can I'm feeling down, and I do appreciate you being 'round.
+@bar=41  [E]Help [A]me get my feet back on the ground, won't you please please help me.
+{end_of_chorus}
+
+{start_of_verse: Verse 4}
+@bar=46  [A]When [C#m]I [F#m]was younger, so much younger than today,
+@bar=49  [D]I [G]never [A]needed anybody's help in any way.
+@bar=52  [C#m]But [F#m]now those days are gone I'm not so self-assured,
+@bar=54  [D]Now [G]I [A]find I've changed my mind, I've opened up the doors.
+{end_of_verse}
+
+{start_of_chorus: Chorus 3}
+Bm                                 Bm/A    G                            G/F#
+@bar=56  Help me if you can I'm feeling down, and I do appreciate you being 'round.
+@bar=61  [E]Help [A]me [F#m]get my feet back on the ground, won't you please please help me.
+@bar=63  A  [ A6 ]
+@bar=65  Help me, help me, ooo.
+X
+{end_of_chorus}
+

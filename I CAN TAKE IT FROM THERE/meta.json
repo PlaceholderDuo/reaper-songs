@@ -1,0 +1,30 @@
+{
+  "title": "I CAN TAKE IT FROM THERE",
+  "artist": "Chris Young",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 177,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 1 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I Can Take It From There  -- Chris Young"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1101514",
+  "tuning": "E A D G B E",
+  "capo": "1",
+  "difficulty": "beginner"
+}

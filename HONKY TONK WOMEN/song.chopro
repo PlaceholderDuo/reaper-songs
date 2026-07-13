@@ -1,0 +1,50 @@
+{title: HONKY TONK WOMEN}
+{artist: The Rolling Stones}
+{key: G}
+
+{start_of_verse: Verse 1}
+@bar=25  The Rolling Stones - Honky Tonk Women
+{end_of_verse}
+
+{start_of_verse: Intro 1}
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+[G]I [C]met a gin-soaked barroom queen in Memphis
+[G]She [A]tried [D]to take me upstairs for a ride
+[G]She [C]had to heave me right across her shoulder
+[G]‘cause [D]I [G]just can't seem to drink you off my mind
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+[G]It's [D]the [G]ho-oooo-nky tonk women
+@bar=30  [G]That [D]gimme, [G]gimme, gimme the honky-tonk blues
+{end_of_chorus}
+
+{start_of_verse: Verse 3}
+@bar=33  [G]I [C]laid a divorcee in New York City
+@bar=37  [G]I [A]had [D]to put up some kind of a fight
+@bar=41  [G]The [C]lady then she covered me in roses
+@bar=45  [G]She [D]blew [G]my nose and then she blew my mind
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=49  [G]It's [D]the [G]ho-oooo-nky tonk women
+@bar=53  [G]That [D]gimme, [G]gimme, gimme the honky-tonk blues
+{end_of_chorus}
+
+{start_of_verse: Solo 1}
+| G   | G   | C   | C   |
+| G   | A   | D   | D   |
+| G   | G   | C   | C   |
+| G   | D   | G   | G
+{end_of_verse}
+
+{start_of_chorus: Chorus 3}
+@bar=80  [G]It's [D]the [G]ho-oooo-nky tonk women
+@bar=84  [G]That [D]gimme, [G]gimme, gimme the honky-tonk blues
+[G]It's [D]the [G]ho-oooo-nky tonk women
+[G]That [D]gimme, [G]gimme, gimme the honky-tonk blues
+X
+{end_of_chorus}
+

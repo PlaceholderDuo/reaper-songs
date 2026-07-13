@@ -1,0 +1,57 @@
+{
+  "title": "Your Man",
+  "artist": "Josh Turner",
+  "bpm": 120,
+  "key": "F#",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 261,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Baby, lock the doors and turn the lights down low"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 65,
+      "text": "F#m"
+    },
+    {
+      "bar": 97,
+      "text": "E"
+    },
+    {
+      "bar": 153,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 161,
+      "text": "F#m"
+    },
+    {
+      "bar": 193,
+      "text": "E"
+    },
+    {
+      "bar": 245,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

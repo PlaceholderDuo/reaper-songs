@@ -1,0 +1,58 @@
+{
+  "title": "Run to You",
+  "artist": "Bryan Adams",
+  "bpm": 120,
+  "key": "F#m",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 213,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "She says her love for me could never die"
+    },
+    {
+      "bar": 37,
+      "text": "I'm gonna run to you"
+    },
+    {
+      "bar": 57,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 65,
+      "text": "She's got a heart of gold she'd never let me down"
+    },
+    {
+      "bar": 89,
+      "text": "I'm gonna run to you"
+    },
+    {
+      "bar": 125,
+      "text": "Em7 D/F#"
+    },
+    {
+      "bar": 149,
+      "text": "Yeah, I'm gonna run to you"
+    },
+    {
+      "bar": 193,
+      "text": "Yeah, Oh, I'm gonna run to you run to you"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2092129"
+}

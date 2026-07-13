@@ -1,0 +1,65 @@
+{
+  "title": "White Wedding",
+  "artist": "Billy Idol",
+  "bpm": 120,
+  "key": "Bm",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 205,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Bm"
+    },
+    {
+      "bar": 41,
+      "text": "It's a nice day to start again"
+    },
+    {
+      "bar": 53,
+      "text": "Hey little sister who is your whip"
+    },
+    {
+      "bar": 81,
+      "text": "It's a nice day to start again"
+    },
+    {
+      "bar": 93,
+      "text": "Take me back home"
+    },
+    {
+      "bar": 101,
+      "text": "Hey little sister what have you done"
+    },
+    {
+      "bar": 133,
+      "text": "It's a nice day to start again"
+    },
+    {
+      "bar": 145,
+      "text": "Bm"
+    },
+    {
+      "bar": 173,
+      "text": "Start again"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

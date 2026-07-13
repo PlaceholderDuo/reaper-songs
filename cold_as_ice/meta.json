@@ -1,0 +1,22 @@
+{
+  "title": "Cold as Ice",
+  "artist": "Foreigner",
+  "bpm": 124,
+  "key": "Em",
+  "duration_bars": 128,
+  "time_sig": [4, 4],
+  "snapshot_id": 13,
+  "notes": "Rock ballad overdriven solo. Hook-driven refrain. Imperceptible groovy pace.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro" },
+    { "bar": 9,  "text": "Cold as ice, inside..." },
+    { "bar": 17, "text": "Love is a flame..." },
+    { "bar": 33, "text": "🎸 Slow solo" },
+    { "bar": 57, "text": "Got to find a way..." },
+    { "bar": 73, "text": "Make it right this time..." },
+    { "bar": 89, "text": "Love me through it..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 13 }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "ug_tab_id": "1203988",
+  "title": "Changes In Latitudes Changes In Attitudes",
+  "artist": "Jimmy Buffett",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 173,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "|      |      |      |      |"
+    },
+    {
+      "bar": 9,
+      "text": "I took off for a weekend last month"
+    },
+    {
+      "bar": 41,
+      "text": "It's those changes in latitudes, changes in attitudes"
+    },
+    {
+      "bar": 57,
+      "text": "Reading departure signs in some big airport"
+    },
+    {
+      "bar": 89,
+      "text": "These changes in latitudes, changes in attitudes"
+    },
+    {
+      "bar": 109,
+      "text": "I think about Paris when I'm high on red wine"
+    },
+    {
+      "bar": 141,
+      "text": "With these changes in latitudes, changes in attitudes"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

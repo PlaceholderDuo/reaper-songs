@@ -1,0 +1,61 @@
+{title: I Want You To Want Me}
+{artist: Cheap Trick}
+{key: }
+
+{start_of_verse: Verse 1}
+@bar=14  I want you to want me
+@bar=17  I need you to need me
+@bar=19  I'd love you to love me
+@bar=21  I'm beggin' you to beg me
+@bar=23  I want you to want me
+@bar=26  I need you to need me
+@bar=28  I'd love you to love me
+{end_of_verse}
+
+{start_of_verse: Pre-chorus 1}
+@bar=30  I'd shine up my old brown shoes
+@bar=32  I'd put on a brand new shirt
+@bar=33  I'd get home early from work
+@bar=34  If you'd say that you love me
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=36  Didn't I, didn't I, didn't I see you cryin'
+@bar=38  Oh, didn't I, didn't I, didn't I see you cryin'
+@bar=41  Feelin' all alone without a friend you know you feel like dyin'
+@bar=43  Oh, didn't I, didn't I, didn't I see you cryin'
+{end_of_chorus}
+
+{start_of_verse: Verse 2}
+@bar=46  I want you to want me
+@bar=48  I need you to need me
+@bar=50  I'd love you to love me
+@bar=52  I'm beggin' you to beg me
+{end_of_verse}
+
+{start_of_verse: Pre-chorus 2}
+@bar=55  I'd shine up my old brown shoes
+@bar=56  I'd put on a brand new shirt
+@bar=57  I'd get home early from work
+@bar=58  If you'd say that you love me
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=61  Didn't I, didn't I, didn't I see you cryin'
+@bar=63  Oh, didn't I, didn't I, didn't I see you cryin'
+@bar=65  Feelin' all alone without a friend you know you feel like dyin'
+@bar=68  Oh, didn't I, didn't I, didn't I see you cryin'
+{end_of_chorus}
+
+{start_of_verse: Solo 1}
+@bar=75  Feelin' all alone without a friend you know you feel like dyin'
+@bar=77  Oh, didn't I, didn't I, didn't I see you cryin'
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+@bar=84  I want you to want me
+@bar=87  I need you to need me
+@bar=89  I'd love you to love me
+@bar=91  I'm beggin' you to beg me
+{end_of_verse}
+

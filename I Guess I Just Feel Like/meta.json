@@ -1,0 +1,49 @@
+{
+  "title": "I Guess I Just Feel Like",
+  "artist": "John Mayer",
+  "bpm": 120,
+  "key": "B",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 197,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A D/A"
+    },
+    {
+      "bar": 13,
+      "text": "D/A               A"
+    },
+    {
+      "bar": 49,
+      "text": "A        D/A                A"
+    },
+    {
+      "bar": 93,
+      "text": "E"
+    },
+    {
+      "bar": 105,
+      "text": "D/A               A        D/A                   A"
+    },
+    {
+      "bar": 157,
+      "text": "A D/A A D/A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

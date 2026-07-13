@@ -1,0 +1,50 @@
+{
+  "title": "SONGS ABOUT RAIN",
+  "artist": "Gary Allan",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 205,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "\"Songs About Rain\" by Gary Allan"
+    },
+    {
+      "bar": 9,
+      "text": "G               D/F#          Em                C         G  D/F#"
+    },
+    {
+      "bar": 45,
+      "text": "G            D/F#         Em         C              G    D/F# Em"
+    },
+    {
+      "bar": 85,
+      "text": "Rainy Night In Georgia and Kentucky Rain,"
+    },
+    {
+      "bar": 113,
+      "text": "G              D/F#     Em          C          G  D/F# Em C"
+    },
+    {
+      "bar": 149,
+      "text": "Rainy Night In Georgia and Kentucky Rain,"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "108833"
+}

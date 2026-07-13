@@ -1,0 +1,27 @@
+{title: Proud Mary}
+{artist: Creedence Clearwater Revival}
+{key: D}
+
+{start_of_verse: Left a good job in the city... 1}
+@bar=3  Left a good job in the city...
+{end_of_verse}
+
+{start_of_verse: Rollin', rollin', rollin' on the river... 2}
+Rollin', rollin', rollin' on the river...
+{end_of_verse}
+
+{start_of_verse: Cleaned a lot of plates in Memphis... 3}
+Cleaned a lot of plates in Memphis...
+{end_of_verse}
+
+{start_of_verse: Rollin', rollin', rollin' on the river... 4}
+Rollin', rollin', rollin' on the river...
+{end_of_verse}
+
+{start_of_verse: If you come down to the river... 5}
+If you come down to the river...
+{end_of_verse}
+
+{start_of_verse: Rollin', rollin', rollin' on the river... 6}
+Rollin', rollin', rollin' on the river...
+{end_of_verse}

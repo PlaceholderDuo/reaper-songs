@@ -1,0 +1,57 @@
+{
+  "title": "OFFICIAL TENNESSEE WHISKEY TABS",
+  "artist": "Chris Stapleton",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 209,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A D/A A"
+    },
+    {
+      "bar": 9,
+      "text": "I used to spend my nights out in a barroom"
+    },
+    {
+      "bar": 37,
+      "text": "You're as smooth as Tennessee whiskey"
+    },
+    {
+      "bar": 65,
+      "text": "I've looked for love in all the same old places"
+    },
+    {
+      "bar": 93,
+      "text": "You're as smooth as Tennessee whiskey"
+    },
+    {
+      "bar": 121,
+      "text": "A Bm A D/A A Bm"
+    },
+    {
+      "bar": 129,
+      "text": "A D/A A          A                          Bm"
+    },
+    {
+      "bar": 161,
+      "text": "You're as smooth as Tennessee whiskey"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

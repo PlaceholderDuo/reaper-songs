@@ -1,0 +1,99 @@
+{title: Beds Are Burning}
+{artist: Midnight Oil}
+{key: Em}
+
+{start_of_intro: Intro}
+[E] [G] [A]
+{end_of_intro}
+
+{start_of_verse: Verse 1}
+@bar=6  Out where the river broke
+@bar=7  The bloodwood and the desert oak
+@bar=9  Holden wrecks and boiling diesels
+@bar=11  Steam in forty five degrees
+{end_of_verse}
+
+{start_of_verse: Pre-Chorus 1}
+@bar=13  [E]The time has come
+@bar=15  [E]To say fair's fair
+@bar=17  [D/E]To pay the rent
+@bar=19  [D/E]To pay our share
+
+@bar=21  [E]The time has come
+@bar=23  [E]A fact's a fact
+@bar=25  [D/E]It belongs to them
+@bar=27  [A/E]Let's give it back
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=31  [Em]How can we dance when our [C]earth is turning
+@bar=35  [G]How do we sleep while our [E]beds are burning
+@bar=39  [Em]How can we dance when our [C]earth is turning
+@bar=43  [D]How do we sleep while our [B7]beds are burning
+{end_of_chorus}
+
+{start_of_verse: Pre-Chorus 2}
+@bar=47  [Em]The time has come to say fair's fair
+@bar=48  [C]To pay the rent now to pay our [G]share
+[D]
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+@bar=51  Four wheels scare the cockatoos
+@bar=57  From Kintore East to Yuendumu
+@bar=59  The western desert lives and breathes
+In forty five degrees
+{end_of_verse}
+
+{start_of_verse: Pre-Chorus 3}
+@bar=63  [E]The time has come
+@bar=65  [E]To say fair's fair
+@bar=67  [D/E]To pay the rent
+@bar=69  [D/E]To pay our share
+
+@bar=71  [E]The time has come
+@bar=73  [A/E]A fact's a fact
+@bar=75  [D/E]It belongs to them
+@bar=77  [A/E]Let's give it back
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=81  [Em]How can we live when our [C]earth is turning
+@bar=85  [G]How do we sleep while our [E]beds are burning
+@bar=89  [Em]How can we live when our [C]earth is turning
+@bar=93  [D]How do we sleep while our [B7]beds are burning
+{end_of_chorus}
+
+{start_of_verse: Pre-Chorus 4}
+@bar=97  [Em]The time has come to say fair's fair
+@bar=98  [C]To pay the rent now to pay our [G]share
+[D]
+{end_of_verse}
+
+{start_of_solo: Solo}
+[Em] [C] [G] [D]
+[Em] [C] [G] [D]
+{end_of_solo}
+
+{start_of_verse: Pre-Chorus 5}
+@bar=100  [Em]The time has come to say fair's fair
+[C]To pay the rent now to pay our [G]share
+[D]
+{end_of_verse}
+
+{start_of_chorus: Chorus 3}
+@bar=106  [Em]How can we live when our [C]earth is turning
+@bar=110  [G]How do we sleep while our [E]beds are burning
+[Em]How can we live when our [C]earth is turning
+[D]How do we sleep while our [B7]beds are burning
+{end_of_chorus}
+
+{start_of_verse: Tag}
+[Em]How can we dance?
+[C]How do we sleep?
+[G]Beds are [D]burning
+{end_of_verse}
+
+{start_of_outro: Outro}
+[E] [G] [A]
+{end_of_outro}

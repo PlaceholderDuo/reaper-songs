@@ -1,0 +1,55 @@
+{title: Valerie}
+{artist: Steve Winwood}
+{key: }
+
+{start_of_verse: Verse 1}
+Valerie by Steve Winwood
+{end_of_verse}
+
+{start_of_verse: Intro 1}
+@bar=6  |    ||[A]           |[D/A]  [A]  [D/A]  |[A]      [D/A]  [A]|             |
+@bar=7  So  wild,  standing there    with her hands in her hair.
+@bar=9  I   can't  help remember    just where she touched me
+@bar=13  There's still   no face       here in   her place
+@bar=18  So cool,  she was like  jazz on a summer's day
+@bar=24  Mu- sic,  high and sweet, then she just blew away
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=25  Now she can't be that warm
+@bar=28  with the wind in her arms
+@bar=32  Valerie,__________ call on me, call on me,_________ Valerie
+@bar=36  Come and see_______ me,  I'm the same boy I used to be
+@bar=38  |[A]          |[D/A]  [A]  [D/A]  |[A]     [D/A]  [A] |             |
+@bar=40  Love songs fill the night, but they don't tell it all,
+@bar=47  Not how  lovers cry out    just like they are dying
+@bar=51  Her cries hang there      in time somewhere
+@bar=56  Someday, some good wind, may blow her back to me,
+@bar=59  Some night I__ may hear, her like she used to be
+{end_of_chorus}
+
+{start_of_chorus: Chorus 2}
+@bar=63  No they can't be that warm
+@bar=66  with the wind in her arms
+@bar=70  Valerie,__________ call on me, call on me,_________ Valerie
+@bar=74  Come and see_______ me,  I'm the same boy I used to be
+@bar=76  |[A]          |[D/A]  [A]  [D/A]  |[A]     [D/A]  [A] |             |
+[Verse A-3] (2:44-) (Synth solo)
+@bar=78  |[Bm]  [A/C#]   [D] |             |[A/E]          |[F#m]        |
+@bar=96  |[Bm]  [A/C#]   [D] |[A/E]          |[F#m]    [Gadd9] |           |
+@bar=97  |[Em7]    [D]     |[A]            |[Em7]    [D]     |[A]          |
+So cool,  she was like,  jazz on a summer's day
+@bar=100  Mu- sic,  high and sweet, then she just blew away
+{end_of_chorus}
+
+{start_of_chorus: Chorus 3}
+@bar=102  Now she can't be that warm
+@bar=105  with the wind in her arms
+@bar=107  Valerie,__________ call on me, call on me,_________ Valerie
+@bar=112  Come and see_______ me,  I'm the same boy I used to be
+@bar=114  |[A]          |[D/A]  [A]  [D/A]  |[A]     [D/A]  [A] |             |
+Coda:(3:58-)
+@bar=116  |[A]          |[D/A]  [A]  [D/A]  |
+I'm  a same boy I used be.___
+{end_of_chorus}
+

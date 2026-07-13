@@ -1,0 +1,54 @@
+{
+  "title": "ITS HARD TO BE HUMBLE",
+  "artist": "Willie Nelson",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 305,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Song has a 3/4 beat"
+    },
+    {
+      "bar": 9,
+      "text": "D"
+    },
+    {
+      "bar": 65,
+      "text": "D"
+    },
+    {
+      "bar": 121,
+      "text": "D"
+    },
+    {
+      "bar": 177,
+      "text": "D"
+    },
+    {
+      "bar": 233,
+      "text": "Oh Lord, it's hard to be humble"
+    },
+    {
+      "bar": 285,
+      "text": "Lord, it's hard to be humble"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "4034683"
+}

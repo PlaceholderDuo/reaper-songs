@@ -1,0 +1,49 @@
+{
+  "title": "You Can Have the Crown",
+  "artist": "Sturgill Simpson",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 281,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Well, I been spendin' all my money on weed n' pills"
+    },
+    {
+      "bar": 81,
+      "text": "D"
+    },
+    {
+      "bar": 133,
+      "text": "Well, I been sittin' on my ass like a bump on a log"
+    },
+    {
+      "bar": 205,
+      "text": "D"
+    },
+    {
+      "bar": 257,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

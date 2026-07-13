@@ -1,0 +1,57 @@
+{
+  "title": "TENNESSEE WHISKEY",
+  "artist": "Chris Stapleton",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 553,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "SONG:   TENNESSEE WHISKEY"
+    },
+    {
+      "bar": 69,
+      "text": "A            Bm               D              A     A D/A A"
+    },
+    {
+      "bar": 125,
+      "text": "Used to spend my nights out in a barroom"
+    },
+    {
+      "bar": 209,
+      "text": "A   D/A D/A A                  Bm  Bm"
+    },
+    {
+      "bar": 265,
+      "text": "I’ve looked for love in all the same old places"
+    },
+    {
+      "bar": 313,
+      "text": "D          A   D/A D/A A                 Bm Bm"
+    },
+    {
+      "bar": 453,
+      "text": "A   A D/A A                 Bm  Bm"
+    },
+    {
+      "bar": 481,
+      "text": "A    A D/A A                 Bm"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

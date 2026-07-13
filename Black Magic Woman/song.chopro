@@ -1,0 +1,15 @@
+{title: Black Magic Woman}
+{artist: Santana}
+{key: Dm}
+
+{start_of_verse: Got a black magic woman... 1}
+@bar=32  Got a black magic woman...
+{end_of_verse}
+
+{start_of_verse: Got a black magic woman... 2}
+@bar=34  Got a black magic woman...
+{end_of_verse}
+
+{start_of_verse: Got a black magic woman... 3}
+@bar=36  Got a black magic woman...
+{end_of_verse}

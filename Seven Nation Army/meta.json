@@ -1,0 +1,66 @@
+{
+  "title": "Seven Nation Army",
+  "artist": "The White Stripes",
+  "bpm": 120,
+  "key": "Em",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 169,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "I'm gonna fight 'em all A seven nation army couldn't hold me"
+    },
+    {
+      "bar": 41,
+      "text": "And the message coming from my eyes"
+    },
+    {
+      "bar": 49,
+      "text": "Chorus 1"
+    },
+    {
+      "bar": 57,
+      "text": "Don't want to hear about it Every single one's got a story"
+    },
+    {
+      "bar": 89,
+      "text": "And a feeling coming from my bones"
+    },
+    {
+      "bar": 109,
+      "text": "I'm gonna Wichita Far from this opera for e_vermore"
+    },
+    {
+      "bar": 137,
+      "text": "And the stains coming from my blood"
+    },
+    {
+      "bar": 145,
+      "text": "Chorus 2"
+    },
+    {
+      "bar": 153,
+      "text": "E5"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1911521"
+}

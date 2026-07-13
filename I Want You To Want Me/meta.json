@@ -1,0 +1,58 @@
+{
+  "ug_tab_id": "41961",
+  "title": "I Want You To Want Me",
+  "artist": "Cheap Trick",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 141,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "I want you to want me"
+    },
+    {
+      "bar": 29,
+      "text": "I'd shine up my old brown shoes"
+    },
+    {
+      "bar": 45,
+      "text": "Didn't I, didn't I, didn't I see you cryin'"
+    },
+    {
+      "bar": 61,
+      "text": "I want you to want me"
+    },
+    {
+      "bar": 77,
+      "text": "I'd shine up my old brown shoes"
+    },
+    {
+      "bar": 93,
+      "text": "Didn't I, didn't I, didn't I see you cryin'"
+    },
+    {
+      "bar": 109,
+      "text": "Feelin' all alone without a friend you know you feel like dyin'"
+    },
+    {
+      "bar": 117,
+      "text": "I want you to want me"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

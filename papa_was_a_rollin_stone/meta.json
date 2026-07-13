@@ -1,0 +1,22 @@
+{
+  "title": "Papa Was a Rollin Stone",
+  "artist": "The Temptations",
+  "bpm": 105,
+  "key": "D",
+  "duration_bars": 128,
+  "time_sig": [4, 4],
+  "snapshot_id": 10,
+  "notes": "Smooth soulful delivery. Tight brass section harmony. Iron-out baritone lead.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎤 Intro" },
+    { "bar": 9,  "text": "My papa was a rolling stone..." },
+    { "bar": 17, "text": "Wherever he was, that's where he hung..." },
+    { "bar": 33, "text": "🎤 Solo" },
+    { "bar": 57, "text": "And this is the story about my papa..." },
+    { "bar": 73, "text": "Yes sir, that's my papa..." },
+    { "bar": 89, "text": "The gentle sound of the accordion..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 10 }
+  ]
+}

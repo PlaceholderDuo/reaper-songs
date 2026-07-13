@@ -1,0 +1,65 @@
+{
+  "title": "OFFICIAL BEAUTIFUL CRAZY TABS",
+  "artist": "Luke Combs",
+  "bpm": 120,
+  "key": "B",
+  "tuning": "E A D G B E",
+  "capo": "4th fret",
+  "difficulty": "",
+  "duration_bars": 221,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G"
+    },
+    {
+      "bar": 9,
+      "text": "G"
+    },
+    {
+      "bar": 17,
+      "text": "G                        Dsus4/F#"
+    },
+    {
+      "bar": 33,
+      "text": "D        G                      Dsus4/F#"
+    },
+    {
+      "bar": 57,
+      "text": "G          Dsus4/F#         Em7       Dsus4/A"
+    },
+    {
+      "bar": 85,
+      "text": "G                                  Dsus4/F#"
+    },
+    {
+      "bar": 109,
+      "text": "G          Dsus4/F#         Em7       Dsus4/A"
+    },
+    {
+      "bar": 137,
+      "text": "Am7            G/B"
+    },
+    {
+      "bar": 161,
+      "text": "G          Dsus4/F#         Em7       Dsus4/A"
+    },
+    {
+      "bar": 201,
+      "text": "Dsus4/A              Cadd9 D G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

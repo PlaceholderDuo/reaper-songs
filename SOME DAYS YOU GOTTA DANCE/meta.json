@@ -1,0 +1,46 @@
+{
+  "title": "SOME DAYS YOU GOTTA DANCE",
+  "artist": "Keith Urban",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 253,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 61,
+      "text": "A"
+    },
+    {
+      "bar": 97,
+      "text": "A"
+    },
+    {
+      "bar": 157,
+      "text": "A"
+    },
+    {
+      "bar": 197,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1934939"
+}

@@ -1,0 +1,49 @@
+{
+  "title": "CADILLAC RANCH",
+  "artist": "Chris LeDoux",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 217,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 53,
+      "text": "Now we called it the Cadillac Ranch"
+    },
+    {
+      "bar": 69,
+      "text": "E"
+    },
+    {
+      "bar": 121,
+      "text": "Now we called it the Cadillac Ranch"
+    },
+    {
+      "bar": 141,
+      "text": "A"
+    },
+    {
+      "bar": 173,
+      "text": "Now we called it the Cadillac Ranch"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

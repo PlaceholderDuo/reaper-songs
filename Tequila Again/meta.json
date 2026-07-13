@@ -1,0 +1,46 @@
+{
+  "ug_tab_id": "2374269",
+  "title": "Tequila Again",
+  "artist": "Brothers Osborne",
+  "bpm": 120,
+  "key": "C",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "I'll never forget the first time kissed her"
+    },
+    {
+      "bar": 41,
+      "text": "We lost our minds, we danced all night"
+    },
+    {
+      "bar": 77,
+      "text": "I've had some lovers, loved some more than others"
+    },
+    {
+      "bar": 109,
+      "text": "We'll lose our minds, we'll dance all night"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

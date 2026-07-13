@@ -1,0 +1,65 @@
+{
+  "title": "Dirt on My Boots",
+  "artist": "Jon Pardi",
+  "bpm": 120,
+  "key": "C#m",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 349,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "C#m"
+    },
+    {
+      "bar": 9,
+      "text": "C#m"
+    },
+    {
+      "bar": 65,
+      "text": "But I'm takin' you uptown tonight"
+    },
+    {
+      "bar": 121,
+      "text": "C#m"
+    },
+    {
+      "bar": 177,
+      "text": "But I'm takin' you uptown tonight"
+    },
+    {
+      "bar": 233,
+      "text": "Oh!"
+    },
+    {
+      "bar": 241,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 249,
+      "text": "A little dirty dancing, blue collar romancing"
+    },
+    {
+      "bar": 277,
+      "text": "But I'm takin' you uptown tonight"
+    },
+    {
+      "bar": 317,
+      "text": "C#m"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

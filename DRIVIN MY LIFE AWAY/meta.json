@@ -1,0 +1,50 @@
+{
+  "title": "DRIVIN MY LIFE AWAY",
+  "artist": "Eddie Rabbitt",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 189,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Well the midnight headlights blind you on a rainy night"
+    },
+    {
+      "bar": 41,
+      "text": "Ooh, I'm drivin' my life away, lookin' for a better way for me"
+    },
+    {
+      "bar": 49,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 57,
+      "text": "E"
+    },
+    {
+      "bar": 105,
+      "text": "Ooh, I'm drivin' my life away, lookin' for a better way for me"
+    },
+    {
+      "bar": 113,
+      "text": "Well the midnight headlights blind you on a rainy night"
+    },
+    {
+      "bar": 153,
+      "text": "Ooh, I'm drivin' my life away, lookin' for a better way for me"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

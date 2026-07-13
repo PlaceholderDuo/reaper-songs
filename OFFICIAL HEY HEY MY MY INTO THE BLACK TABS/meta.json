@@ -1,0 +1,49 @@
+{
+  "title": "OFFICIAL HEY HEY MY MY INTO THE BLACK TABS",
+  "artist": "Neil Young",
+  "bpm": 120,
+  "key": "Am",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 273,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Am G Fmaj7"
+    },
+    {
+      "bar": 21,
+      "text": "Am        G     Fmaj7"
+    },
+    {
+      "bar": 77,
+      "text": "Out of the blue"
+    },
+    {
+      "bar": 145,
+      "text": "The king is gone"
+    },
+    {
+      "bar": 213,
+      "text": "Am        G     Fmaj7"
+    },
+    {
+      "bar": 257,
+      "text": "Am G Fmaj7 Am"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

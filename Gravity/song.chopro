@@ -1,0 +1,40 @@
+{title: Gravity}
+{artist: John Mayer}
+{key: G}
+
+{start_of_verse: Intro}
+[G] [G] [C] [C]
+{end_of_verse}
+
+{start_of_verse: Verse 1}
+@bar=13  [G]Gravity is working a[C]gainst me
+@bar=17  And [G]gravity wants to bring me [C]down
+
+@bar=20  [Am7]Oh I'll never know what makes this man
+@bar=22  [D7]With all the love that his heart can stand
+@bar=25  [Gm/Bb]Dream of ways to throw it [Ebmaj7]all a[D7]way
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+@bar=29  [G]Gravity is working a[C]gainst me
+@bar=32  And [G]gravity wants to bring me [C]down
+
+@bar=36  [Am7]Oh twice as much ain't twice as good
+@bar=38  [D7]And can't sustain like one half could
+@bar=40  [Gm/Bb]It's wanting more that's gonna [Ebmaj7]send me to my [D7]knees
+{end_of_chorus}
+
+{start_of_solo: Solo}
+[G] [G] [C] [C]
+[G] [G] [C] [C]
+{end_of_solo}
+
+{start_of_verse: Outro}
+@bar=60  [G]Gravity, stay the hell away from [C]me
+@bar=64  [G]Gravity has taken better men than [C]me
+@bar=67  How can that be?
+@bar=68  Just [G]keep me where the light is
+@bar=70  Just [C]keep me where the light is
+@bar=72  [G]Keep you me where the light is
+@bar=73  [C]Come on keep me where the light is
+{end_of_verse}

@@ -1,0 +1,57 @@
+{
+  "title": "Drinkin Problem",
+  "artist": "Midland",
+  "bpm": 120,
+  "key": "F#m",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 313,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "One more night, one more down"
+    },
+    {
+      "bar": 37,
+      "text": "A"
+    },
+    {
+      "bar": 117,
+      "text": "Last call gets later and later"
+    },
+    {
+      "bar": 125,
+      "text": "I come in here so I don't have to hate her"
+    },
+    {
+      "bar": 149,
+      "text": "A"
+    },
+    {
+      "bar": 237,
+      "text": "Just a solution"
+    },
+    {
+      "bar": 245,
+      "text": "C#m"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{title: Summer of '69}
+{artist: Bryan Adams}
+{key: D}
+
+{start_of_verse: Intro}
+[D]Intro [A]riff [G]
+[D]Strum [A]pattern [G]
+{end_of_verse}
+
+{start_of_verse: Verse 1}
+@bar=3  I got my [D]first real six-[A]string
+@bar=5  Bought it at the [G]five and [D]dime
+@bar=7  Played it 'til my [A]fingers [G]bled
+@bar=9  Was the [D]summer of [A]'69
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+@bar=11  Me and some [D]guys from [A]school
+@bar=13  Had a [G]band and we [D]tried real hard
+@bar=15  Jimmy [A]quit and Joey [G]got married
+@bar=17  But I [D]should have [A]known we'd [G]never get [D]far
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+@bar=19  Oh, [D]when I look [A]back now
+@bar=21  That [G]summer seemed to [D]last forever
+@bar=23  And [D]if I had the [A]choice
+@bar=25  Yeah, I'd [G]always wanna be [A]there
+@bar=27  Those were the [D]best days of my [A]life
+{end_of_chorus}
+
+{start_of_solo: Solo}
+[D] [A] [G] [D]  [D] [A] [G] [D]
+[D] [A] [G] [D]  [D] [A] [G] [A]
+{end_of_solo}
+
+{start_of_verse: Bridge}
+@bar=30  [Ain't] [D]no use in [A]complainin'
+@bar=35  When you've [G]got a job to [D]do
+@bar=37  Spent my [A]evenings down at the [G]drive-in
+@bar=39  And that's [D]where I [A]met [G]you [D]
+{end_of_verse}
+
+{start_of_chorus: Chorus}
+Oh, [D]when I look [A]back now
+That [G]summer seemed to [D]last forever
+And [D]if I had the [A]choice
+Yeah, I'd [G]always wanna be [A]there
+@bar=49  Those were the [D]best days of my [A]life
+{end_of_chorus}
+
+{start_of_verse: Outro}
+@bar=54  [D]Back in [A]summer of [G]'69 [D]
+[D]Oh, it [A]was [G]summer of [D]'69
+{end_of_verse}

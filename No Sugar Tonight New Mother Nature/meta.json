@@ -1,0 +1,77 @@
+{
+  "title": "No Sugar Tonight New Mother Nature",
+  "artist": "The Guess Who",
+  "bpm": 120,
+  "key": "F#",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 461,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 13 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "F# G#m7/F#"
+    },
+    {
+      "bar": 45,
+      "text": "No sugar tonight in my coffee"
+    },
+    {
+      "bar": 85,
+      "text": "F# G#m7/F#       F#     G#m7/F#           F# G#m7/F#"
+    },
+    {
+      "bar": 117,
+      "text": "No sugar tonight in my coffee"
+    },
+    {
+      "bar": 149,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 157,
+      "text": "F# G#m7/F# F# G#m7/F#"
+    },
+    {
+      "bar": 225,
+      "text": "Cause it's the new mother nature taking over"
+    },
+    {
+      "bar": 249,
+      "text": "F#                     G#m7/F#"
+    },
+    {
+      "bar": 313,
+      "text": "Cause it's the new mother nature taking over"
+    },
+    {
+      "bar": 333,
+      "text": "F#                   G#m7/F#"
+    },
+    {
+      "bar": 397,
+      "text": "Cause it's the new mother nature taking over"
+    },
+    {
+      "bar": 417,
+      "text": "Dat'n-doo-dow dow-dat'n-doo-dow"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

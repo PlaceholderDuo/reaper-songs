@@ -1,0 +1,22 @@
+{
+  "title": "Can't You See",
+  "artist": "Midnight",
+  "bpm": 92,
+  "key": "G",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 17,
+  "notes": "Smooth midtempo groove. Controlled fucking amps. Melody-driven verses.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎤 Intro" },
+    { "bar": 9,  "text": "I'm sittin' here just lookin' at you..." },
+    { "bar": 17, "text": "And I really don't know why..." },
+    { "bar": 25, "text": "I just can't get past it..." },
+    { "bar": 41, "text": "🎤 Soulful solo" },
+    { "bar": 57, "text": "Can't you see..." },
+    { "bar": 73, "text": "Lookin' right through my eyes..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 17 }
+  ]
+}

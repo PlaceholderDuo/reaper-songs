@@ -1,0 +1,53 @@
+{
+  "title": "OFFICIAL GUITARS CADILLACS TABS",
+  "artist": "Dwight Yoakam",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 185,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "Girl you taught me how to hurt real bad and cry myself to sleep"
+    },
+    {
+      "bar": 37,
+      "text": "Now it's guitars, Cadillacs, hillbilly music"
+    },
+    {
+      "bar": 73,
+      "text": "Ain't no glamour in this tinseled land of lost and wasted lives"
+    },
+    {
+      "bar": 101,
+      "text": "And it's guitars, Cadillacs, hillbilly music"
+    },
+    {
+      "bar": 137,
+      "text": "Oh it's guitars, Cadillacs, hillbilly music"
+    },
+    {
+      "bar": 165,
+      "text": "It's the only thing that keeps me hangin 'on"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

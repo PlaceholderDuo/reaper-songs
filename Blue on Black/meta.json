@@ -1,0 +1,53 @@
+{
+  "title": "Blue on Black",
+  "artist": "Kenny Wayne Shepherd",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "D                        Cadd9       G"
+    },
+    {
+      "bar": 29,
+      "text": "D        Cadd9 G         D       Cadd9  G"
+    },
+    {
+      "bar": 61,
+      "text": "D"
+    },
+    {
+      "bar": 105,
+      "text": "D        Cadd9 G      D       Cadd9  G"
+    },
+    {
+      "bar": 137,
+      "text": "D"
+    },
+    {
+      "bar": 181,
+      "text": "| D       | C  G    | x7"
+    },
+    {
+      "bar": 189,
+      "text": "D"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

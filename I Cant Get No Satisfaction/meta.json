@@ -1,0 +1,81 @@
+{
+  "title": "I Cant Get No Satisfaction",
+  "artist": "The Rolling Stones",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 205,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 14 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "I can't get no satisfaction"
+    },
+    {
+      "bar": 17,
+      "text": "'Cause I try and I try and"
+    },
+    {
+      "bar": 25,
+      "text": "I can't get no"
+    },
+    {
+      "bar": 53,
+      "text": "Hey hey hey, that's what I say"
+    },
+    {
+      "bar": 61,
+      "text": "I can't get no satisfaction"
+    },
+    {
+      "bar": 81,
+      "text": "I try and I try and I try"
+    },
+    {
+      "bar": 89,
+      "text": "I can't get no, I can't get no"
+    },
+    {
+      "bar": 117,
+      "text": "Hey hey hey , that's what I say"
+    },
+    {
+      "bar": 125,
+      "text": "I can't get no satisfaction"
+    },
+    {
+      "bar": 133,
+      "text": "Cause I try and I try and"
+    },
+    {
+      "bar": 141,
+      "text": "I can't get no"
+    },
+    {
+      "bar": 169,
+      "text": "Hey hey hey, that's what I say"
+    },
+    {
+      "bar": 177,
+      "text": "I can't get no, I can't get no"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

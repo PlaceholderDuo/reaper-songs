@@ -1,0 +1,65 @@
+{
+  "title": "OFFICIAL RUNNIN DOWN A DREAM TABS",
+  "artist": "Tom Petty",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 253,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 33,
+      "text": "Yeah runnin' down a dream"
+    },
+    {
+      "bar": 49,
+      "text": "E"
+    },
+    {
+      "bar": 73,
+      "text": "Yeah runnin' down a dream"
+    },
+    {
+      "bar": 93,
+      "text": "Cmaj7    Dsus2    E"
+    },
+    {
+      "bar": 109,
+      "text": "E"
+    },
+    {
+      "bar": 133,
+      "text": "Yeah runnin' down a dream"
+    },
+    {
+      "bar": 169,
+      "text": "Cmaj7    Dsus2    E"
+    },
+    {
+      "bar": 185,
+      "text": "Cmaj7    Dsus2    E"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

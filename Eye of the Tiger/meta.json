@@ -1,0 +1,62 @@
+{
+  "title": "Eye of the Tiger",
+  "artist": "Survivor",
+  "bpm": 120,
+  "key": "Cm",
+  "tuning": "E A D G B E",
+  "capo": "3rd fret",
+  "difficulty": "Beginner",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Bm7   D*"
+    },
+    {
+      "bar": 29,
+      "text": "Em"
+    },
+    {
+      "bar": 49,
+      "text": "Risin' up, back on the street,"
+    },
+    {
+      "bar": 81,
+      "text": "D*    Em  Am                            G               D"
+    },
+    {
+      "bar": 109,
+      "text": "Face to face, out in the heat,"
+    },
+    {
+      "bar": 125,
+      "text": "D*    Em  Am                            G               D"
+    },
+    {
+      "bar": 153,
+      "text": "Risin' up, straight to the top,"
+    },
+    {
+      "bar": 169,
+      "text": "D*    Em  Am                            G               D"
+    },
+    {
+      "bar": 193,
+      "text": "Em"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1483686"
+}

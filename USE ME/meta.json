@@ -1,0 +1,57 @@
+{
+  "title": "USE ME",
+  "artist": "Bill Withers",
+  "bpm": 120,
+  "key": "Em",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 253,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Verse 1"
+    },
+    {
+      "bar": 57,
+      "text": "My friends"
+    },
+    {
+      "bar": 81,
+      "text": "N.C."
+    },
+    {
+      "bar": 113,
+      "text": "My brother"
+    },
+    {
+      "bar": 137,
+      "text": "N.C."
+    },
+    {
+      "bar": 169,
+      "text": "Oh sometimes"
+    },
+    {
+      "bar": 193,
+      "text": "N.C."
+    },
+    {
+      "bar": 225,
+      "text": "Talking about you using me but it all depends on what you do"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

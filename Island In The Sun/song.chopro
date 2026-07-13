@@ -1,0 +1,89 @@
+{title: Island In The Sun}
+{artist: Weezer}
+{key: Em}
+
+{start_of_verse: Verse 1}
+Em:  x79987
+Am:  xxx555  Note: If you keep hitting the D string, do xx5555
+D:   xx0232
+G:   xx5433
+{end_of_verse}
+
+{start_of_verse: Intro 1}
+@bar=2  Hip hip
+@bar=4  Hip hip
+@bar=6  Hip hip
+@bar=9  Hip hip
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+@bar=10  When you're on a holiday
+@bar=12  You can't find the words to say
+@bar=14  All the things that come to you
+@bar=16  And I wanna feel it too
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=18  On an island in the sun
+@bar=20  We'll be playing and having fun
+@bar=22  And it makes me feel so fine
+@bar=24  I can't control my brain
+{end_of_chorus}
+
+{start_of_verse: Interlude 1}
+@bar=26  Hip hip
+@bar=30  Hip hip
+{end_of_verse}
+
+{start_of_verse: Verse 3}
+@bar=31  When you're on a golden sea
+@bar=33  You don't need no memory
+@bar=35  Just a place to call your own
+@bar=37  As we drift into the zone
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=39  On an island in the sun
+@bar=41  We'll be playing and having fun
+@bar=43  And it makes me feel so fine
+@bar=45  I can't control my brain
+{end_of_chorus}
+
+{start_of_verse: Bridge 1}
+@bar=47  We'll run away together
+@bar=49  We'll spend some time forever
+@bar=51  We'll never feel bad anymore (Hip hip)
+{end_of_verse}
+
+{start_of_verse: Interlude 2}
+@bar=55  Hip hip
+@bar=57  Hip hip
+{end_of_verse}
+
+{start_of_verse: Solo 1}
+{end_of_verse}
+
+{start_of_chorus: Chorus 3}
+@bar=61  On an island in the sun
+@bar=70  We'll be playing and having fun
+@bar=72  And it makes me feel so fine
+@bar=74  I can't control my brain
+{end_of_chorus}
+
+{start_of_verse: Bridge 2}
+@bar=76  We'll run away together
+@bar=78  We'll spend some time forever
+@bar=81  We'll never feel bad anymore
+{end_of_verse}
+
+{start_of_verse: Outro 1}
+@bar=84  Hip hip
+@bar=86  Hip hip (We'll never feel bad anymore)
+@bar=88  Hip hip
+@bar=94  Hip hip (No no)
+@bar=96  Hip hip
+Hip hip (We'll never feel bad anymore)
+@bar=98  Hip hip
+Hip hip (No no)
+{end_of_verse}
+

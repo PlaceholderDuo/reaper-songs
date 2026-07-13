@@ -1,0 +1,49 @@
+{
+  "title": "Gentle on My Mind Chords",
+  "artist": "Glen Campbell",
+  "bpm": 120,
+  "key": "Eb",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "Beginner",
+  "duration_bars": 297,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Gentle On My Mind"
+    },
+    {
+      "bar": 33,
+      "text": "D"
+    },
+    {
+      "bar": 41,
+      "text": "D                      Dmaj7          D6"
+    },
+    {
+      "bar": 109,
+      "text": "D              Dmaj7"
+    },
+    {
+      "bar": 169,
+      "text": "D                   Dmaj7"
+    },
+    {
+      "bar": 225,
+      "text": "D             Dmaj7            D6"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

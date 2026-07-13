@@ -1,0 +1,62 @@
+{
+  "title": "DIFFERENT KIND OF FINE",
+  "artist": "Zac Brown Band",
+  "bpm": 120,
+  "key": "",
+  "tuning": "Eb Ab Db Gb Bb Eb",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 325,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "-----------------------------------------------------------------------------"
+    },
+    {
+      "bar": 57,
+      "text": "G (x4)"
+    },
+    {
+      "bar": 65,
+      "text": "She make a train take a dirt road"
+    },
+    {
+      "bar": 101,
+      "text": "G"
+    },
+    {
+      "bar": 153,
+      "text": "She make a train take a dirt road"
+    },
+    {
+      "bar": 189,
+      "text": "G"
+    },
+    {
+      "bar": 197,
+      "text": "G"
+    },
+    {
+      "bar": 237,
+      "text": "She make a train take a dirt road"
+    },
+    {
+      "bar": 273,
+      "text": "She make a train take a dirt road"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1514906"
+}

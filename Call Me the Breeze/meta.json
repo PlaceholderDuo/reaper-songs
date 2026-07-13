@@ -1,0 +1,62 @@
+{
+  "title": "Call Me the Breeze",
+  "artist": "Lynyrd Skynyrd",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "novice",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "A"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 49,
+      "text": "A"
+    },
+    {
+      "bar": 93,
+      "text": "A"
+    },
+    {
+      "bar": 101,
+      "text": "I got to keep movin' on"
+    },
+    {
+      "bar": 145,
+      "text": "Solo 2"
+    },
+    {
+      "bar": 153,
+      "text": "A"
+    },
+    {
+      "bar": 193,
+      "text": "A"
+    },
+    {
+      "bar": 233,
+      "text": "Oooh Mister Breeze"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "851290"
+}

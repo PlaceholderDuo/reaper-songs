@@ -1,0 +1,57 @@
+{
+  "title": "SITTIN ON THE DOCK OF THE BAY CHORDS (ver 6)",
+  "artist": "Otis Redding",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 249,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Sittin' On The Dock Of The Bay chords"
+    },
+    {
+      "bar": 17,
+      "text": "G                      B7 *"
+    },
+    {
+      "bar": 37,
+      "text": "I'm sittin' on the dock of the bay"
+    },
+    {
+      "bar": 53,
+      "text": "I left my home in Georgia"
+    },
+    {
+      "bar": 69,
+      "text": "So I'm just gonna sit on the dock of the bay"
+    },
+    {
+      "bar": 85,
+      "text": "Look like, nothing's gonna change"
+    },
+    {
+      "bar": 101,
+      "text": "Sittin' here resting my bones"
+    },
+    {
+      "bar": 117,
+      "text": "Now I'm just gonna sit at the dock of the bay"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

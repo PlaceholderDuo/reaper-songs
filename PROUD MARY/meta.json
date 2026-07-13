@@ -1,0 +1,60 @@
+{
+  "title": "PROUD MARY",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "D"
+    },
+    {
+      "bar": 29,
+      "text": "A"
+    },
+    {
+      "bar": 53,
+      "text": "D"
+    },
+    {
+      "bar": 73,
+      "text": "A"
+    },
+    {
+      "bar": 97,
+      "text": "D"
+    },
+    {
+      "bar": 109,
+      "text": "If you come down to the river"
+    },
+    {
+      "bar": 125,
+      "text": "A"
+    },
+    {
+      "bar": 149,
+      "text": "D"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1947457",
+  "tuning": "E A D G B E"
+}

@@ -1,0 +1,33 @@
+{title: While my guitar gently weeps}
+{artist: The Beatles}
+{key: Am}
+
+{start_of_verse: Verse 1}
+{title: While my guitar gently weeps}
+{artist: The Beatles}
+{key: C}
+{start_of_verse: Chords}
+[Am]  [Am/G]  [Am/F#]  [F]  [G]  [D]  [E]  [C]  [A]  [C#m]  [F#m]  [Bm]
+{end_of_verse}
+@bar=7  I lo-ok at you al-l see the lo-ve there that's sleep-ing
+@bar=12  While my gui-ta-r gent-ly wee-ps
+@bar=15  I lo-ok at the flo-or and I se-e it needs sweep-  ing
+@bar=19  Still my gui-ta-r gent-ly wee-ps
+@bar=23  I don't know w-h-y no-bo-dy told  you
+@bar=27  How  to un-fold  your lo-ve
+@bar=31  I don't know h-  o-w some-  one con-trolled you
+@bar=35  They  bought and sold   yo-u
+@bar=39  I lo-ok at the wor-ld and I no-  tice it's turn-  ing
+@bar=43  While my gui-ta-r gent-ly wee-ps
+@bar=46  With eve-  ry mis-ta-ke we must sure-  ly be learn-  ing
+@bar=51  Still my gui-ta-r gent-ly wee-ps
+@bar=55  I don't know h-o-w you were di-vert-  ed
+@bar=59  You  were per-vert-  ed to-o
+@bar=63  I don't know h-  o-w you  were in-vert-ed
+@bar=67  No  one a-ler-  ted you
+I lo-ok at you al-l see the lo-ve there that's sleep-  ing
+@bar=74  While my gui-ta-r gent-ly wee-ps
+Look at you a-ll
+@bar=82  Still my gui-t-ar gent-ly wee-ps
+{end_of_verse}
+

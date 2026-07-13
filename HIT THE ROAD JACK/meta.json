@@ -1,0 +1,52 @@
+{
+  "title": "HIT THE ROAD JACK",
+  "artist": "Ray Charles",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 161,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Hit the road Jack and don't you come back no more, no more, no more, no"
+    },
+    {
+      "bar": 37,
+      "text": "Woah Woman, oh woman, don't treat me so mean,"
+    },
+    {
+      "bar": 57,
+      "text": "Hit the road Jack and don't you come back no more, no more, no more, no more"
+    },
+    {
+      "bar": 77,
+      "text": "Now baby, listen baby, don't ya treat me thisa way"
+    },
+    {
+      "bar": 105,
+      "text": "Hit the road Jack and don't you come back no more, no more, no more, no more"
+    },
+    {
+      "bar": 125,
+      "text": "Well don't you come back no more"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2149083",
+  "tuning": "E A D G B E"
+}

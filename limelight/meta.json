@@ -1,0 +1,22 @@
+{
+  "title": "Limelight",
+  "artist": "Rush",
+  "bpm": 168,
+  "key": "C",
+  "duration_bars": 128,
+  "time_sig": [4, 4],
+  "snapshot_id": 15,
+  "notes": "Proggy synth arpeggios. Tempo-heavy lines. Double-time feel. Fast arpeggios for solo.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎹 Synth intro" },
+    { "bar": 9,  "text": "We're just a bunch of robots..." },
+    { "bar": 17, "text": "Limelight, so keen..." },
+    { "bar": 25, "text": "Ever wishing we were seen..." },
+    { "bar": 41, "text": "🎸 High-energy solo" },
+    { "bar": 73, "text": "Gettin' noticed..." },
+    { "bar": 89, "text": "In the spotlight tonight..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 15 }
+  ]
+}

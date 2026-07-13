@@ -1,0 +1,53 @@
+{
+  "title": "LIZA JANE",
+  "artist": "Vince Gill",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 121,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Artist: Vince Gill"
+    },
+    {
+      "bar": 9,
+      "text": "A"
+    },
+    {
+      "bar": 21,
+      "text": "A"
+    },
+    {
+      "bar": 33,
+      "text": "Girl I got it bad for you. There ain't nothing I won't do."
+    },
+    {
+      "bar": 53,
+      "text": "A"
+    },
+    {
+      "bar": 65,
+      "text": "Girl I got it bad for you. There ain't nothing I won't do."
+    },
+    {
+      "bar": 81,
+      "text": "A"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1231389",
+  "tuning": "E A D G B E",
+  "difficulty": "novice"
+}

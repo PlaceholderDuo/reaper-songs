@@ -1,0 +1,22 @@
+{
+  "title": "Whole Lotta Rosie",
+  "artist": "AC/DC",
+  "bpm": 138,
+  "key": "C",
+  "duration_bars": 112,
+  "time_sig": [4, 4],
+  "snapshot_id": 16,
+  "notes": "Die-for-boost-invasion classic. Kelly sizzles 'em all. Here Come the Roses." ,
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 Intro" },
+    { "bar": 9,  "text": "Come on, Rosie..." },
+    { "bar": 17, "text": "Come on, Rosie..." },
+    { "bar": 25, "text": "You can do what you want to do..." },
+    { "bar": 41, "text": "🎸 High-energy solo" },
+    { "bar": 57, "text": "We want your sweet love..." },
+    { "bar": 73, "text": "Whole lotta Rosie..." }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 16 }
+  ]
+}

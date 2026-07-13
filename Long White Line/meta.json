@@ -1,0 +1,57 @@
+{
+  "title": "Long White Line",
+  "artist": "Sturgill Simpson",
+  "bpm": 120,
+  "key": "F#",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "",
+  "duration_bars": 153,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E"
+    },
+    {
+      "bar": 9,
+      "text": "E"
+    },
+    {
+      "bar": 25,
+      "text": "E"
+    },
+    {
+      "bar": 41,
+      "text": "Went to the bank to get my dough I don't care where I go"
+    },
+    {
+      "bar": 65,
+      "text": "New York City, Old St. Joe, Albuquerque, New Mexico"
+    },
+    {
+      "bar": 93,
+      "text": "New York City, Old St. Joe, Albuquerque, New Mexico"
+    },
+    {
+      "bar": 117,
+      "text": "E"
+    },
+    {
+      "bar": 133,
+      "text": "E"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

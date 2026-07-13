@@ -1,0 +1,49 @@
+{
+  "title": "KNOCKIN ON HEAVENS DOOR CHORDS (ver 2)",
+  "artist": "Bob Dylan",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 89,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Oo oo-oo oo"
+    },
+    {
+      "bar": 9,
+      "text": "Mama take this badge off of me"
+    },
+    {
+      "bar": 25,
+      "text": "Knock, knock, knockin' on heaven's door"
+    },
+    {
+      "bar": 41,
+      "text": "Mama put my guns in the ground"
+    },
+    {
+      "bar": 57,
+      "text": "Knock, knock, knockin' on heaven's door"
+    },
+    {
+      "bar": 73,
+      "text": "Oo oo-oo oo (fade)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

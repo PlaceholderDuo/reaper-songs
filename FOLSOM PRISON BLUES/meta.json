@@ -1,0 +1,58 @@
+{
+  "title": "FOLSOM PRISON BLUES",
+  "artist": "Johnny Cash",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 149,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Tune down a whole step or transpose -2 to match recording."
+    },
+    {
+      "bar": 9,
+      "text": "G"
+    },
+    {
+      "bar": 17,
+      "text": "G"
+    },
+    {
+      "bar": 41,
+      "text": "G"
+    },
+    {
+      "bar": 65,
+      "text": "| G  | G  | G  | G  | G  | G  | G  | G  |"
+    },
+    {
+      "bar": 77,
+      "text": "G"
+    },
+    {
+      "bar": 101,
+      "text": "| G  | G  | G  | G  | G  | G  | G  | G  |"
+    },
+    {
+      "bar": 113,
+      "text": "G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2148833"
+}

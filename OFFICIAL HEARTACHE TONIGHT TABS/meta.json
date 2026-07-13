@@ -1,0 +1,69 @@
+{
+  "title": "OFFICIAL HEARTACHE TONIGHT TABS",
+  "artist": "Eagles",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 317,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 11 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Somebody's gonna hurt someone"
+    },
+    {
+      "bar": 61,
+      "text": "a heartache tonight, I know."
+    },
+    {
+      "bar": 73,
+      "text": "Some people like to stay out late"
+    },
+    {
+      "bar": 117,
+      "text": "A heartache tonight, I know."
+    },
+    {
+      "bar": 169,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 177,
+      "text": "G"
+    },
+    {
+      "bar": 185,
+      "text": "Somebody's gonna hurt someone, somebody"
+    },
+    {
+      "bar": 233,
+      "text": "A heartache tonight, I know"
+    },
+    {
+      "bar": 293,
+      "text": "Solo 2"
+    },
+    {
+      "bar": 301,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

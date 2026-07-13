@@ -1,0 +1,54 @@
+{
+  "ug_tab_id": "1461074",
+  "title": "Giving It Up For Your Love",
+  "artist": "Delbert McClinton",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "intermediate",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Givin' It Up For Your Love"
+    },
+    {
+      "bar": 9,
+      "text": "x4"
+    },
+    {
+      "bar": 17,
+      "text": "Givin' it up for your love – everything"
+    },
+    {
+      "bar": 41,
+      "text": "Givin' it up for your love – everything"
+    },
+    {
+      "bar": 57,
+      "text": "Well, I thought about it"
+    },
+    {
+      "bar": 93,
+      "text": "Givin' it up for your love – everything"
+    },
+    {
+      "bar": 157,
+      "text": "Givin' it up for your love – everything"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

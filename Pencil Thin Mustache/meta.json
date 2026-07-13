@@ -1,0 +1,57 @@
+{
+  "title": "Pencil Thin Mustache",
+  "artist": "Jimmy Buffett",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "| D   F#7   | B7     | E   A   | D   A   |"
+    },
+    {
+      "bar": 9,
+      "text": "Now they make new movies in old black and white"
+    },
+    {
+      "bar": 25,
+      "text": "I wish I had a pencil thin moustache"
+    },
+    {
+      "bar": 57,
+      "text": "Then it's Bandstand, Disneyland, growin' up fast"
+    },
+    {
+      "bar": 81,
+      "text": "| D   F#7   | B7     | E7  A7  | D     |"
+    },
+    {
+      "bar": 89,
+      "text": "Then it's flat top, dirty bop, coppin' a feel"
+    },
+    {
+      "bar": 105,
+      "text": "Yeah, but now I'm gettin' old, don't wear underwear"
+    },
+    {
+      "bar": 121,
+      "text": "I wish I had a pencil thin moustache"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Desperado",
+  "artist": "Eagles",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 181,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Asus2 D"
+    },
+    {
+      "bar": 9,
+      "text": "Desperado, why don't you come to your senses."
+    },
+    {
+      "bar": 69,
+      "text": "Desperado, oh you ain't gettin' no younger."
+    },
+    {
+      "bar": 93,
+      "text": "G D/F#           Em                   Bm"
+    },
+    {
+      "bar": 125,
+      "text": "D7       G  F/A    G/B       C               Cm6"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2090905"
+}

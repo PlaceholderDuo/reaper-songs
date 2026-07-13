@@ -1,0 +1,61 @@
+{
+  "title": "PERFECTLY LONELY",
+  "artist": "John Mayer",
+  "bpm": 120,
+  "key": "",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Beginner",
+  "duration_bars": 381,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "C  F C Dm  G  x2"
+    },
+    {
+      "bar": 81,
+      "text": "Had a little love,"
+    },
+    {
+      "bar": 133,
+      "text": "I'm perfectly lonely"
+    },
+    {
+      "bar": 157,
+      "text": "I see friends around from time to time"
+    },
+    {
+      "bar": 185,
+      "text": "Em"
+    },
+    {
+      "bar": 237,
+      "text": "Am"
+    },
+    {
+      "bar": 289,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 297,
+      "text": "C"
+    },
+    {
+      "bar": 329,
+      "text": "It's the way, it's the way, it's the way that I want it"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

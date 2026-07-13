@@ -1,0 +1,57 @@
+{
+  "title": "Hard to Handle",
+  "artist": "The Black Crowes",
+  "bpm": 120,
+  "key": "B",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 297,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "B5"
+    },
+    {
+      "bar": 9,
+      "text": "B5"
+    },
+    {
+      "bar": 45,
+      "text": "F#5"
+    },
+    {
+      "bar": 73,
+      "text": "B5"
+    },
+    {
+      "bar": 109,
+      "text": "F#5"
+    },
+    {
+      "bar": 145,
+      "text": "B5"
+    },
+    {
+      "bar": 181,
+      "text": "F#5"
+    },
+    {
+      "bar": 281,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

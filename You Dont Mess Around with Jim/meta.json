@@ -1,0 +1,65 @@
+{
+  "title": "You Dont Mess Around with Jim",
+  "artist": "Jim Croce",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 277,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 10 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Uptown got its hustlers The bowery got its bums 42nd Street got Big"
+    },
+    {
+      "bar": 45,
+      "text": "You don't tug on Superman's cape"
+    },
+    {
+      "bar": 69,
+      "text": "Well outta south Alabama come a country boy"
+    },
+    {
+      "bar": 109,
+      "text": "That you don't tug on Superman's cape"
+    },
+    {
+      "bar": 133,
+      "text": "Well, a hush fell over the pool room"
+    },
+    {
+      "bar": 185,
+      "text": "You don't spit into the wind"
+    },
+    {
+      "bar": 205,
+      "text": "Yeah, big Jim got his hat"
+    },
+    {
+      "bar": 221,
+      "text": "You don't spit into the wind"
+    },
+    {
+      "bar": 237,
+      "text": "E6"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

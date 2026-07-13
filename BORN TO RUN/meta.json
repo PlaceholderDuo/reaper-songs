@@ -1,0 +1,45 @@
+{
+  "title": "BORN TO RUN",
+  "artist": "Bruce Springsteen",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Advanced",
+  "duration_bars": 417,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 5 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "ssteinwender@gmx.at"
+    },
+    {
+      "bar": 17,
+      "text": "In the day we sweat it out on the streets of a runaway American dream"
+    },
+    {
+      "bar": 73,
+      "text": "Wendy let me in, I wanna be your friend, I want to guard your dreams and"
+    },
+    {
+      "bar": 161,
+      "text": "Dsus4    D      Dsus4        D      Gsus4           G    Gsus4 G"
+    },
+    {
+      "bar": 313,
+      "text": "E                                        A                 B7sus4  B"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

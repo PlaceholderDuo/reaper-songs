@@ -1,0 +1,70 @@
+{
+  "title": "BORN ON THE BAYOU",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 133,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 12 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "E7"
+    },
+    {
+      "bar": 9,
+      "text": "Now when I was just a little boy I stand up to my daddy's knee"
+    },
+    {
+      "bar": 21,
+      "text": "And I can remember the Fourth of July runnin' through the back wood bare"
+    },
+    {
+      "bar": 33,
+      "text": "Born on the bayou"
+    },
+    {
+      "bar": 45,
+      "text": "E7"
+    },
+    {
+      "bar": 53,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 61,
+      "text": "Wish I was back on the bayou rollin' with some Cajun Queen"
+    },
+    {
+      "bar": 69,
+      "text": "E7"
+    },
+    {
+      "bar": 85,
+      "text": "Interlude 2"
+    },
+    {
+      "bar": 93,
+      "text": "And I can remember the Fourth of July runnin' through the back wood bare"
+    },
+    {
+      "bar": 105,
+      "text": "Born on the bayou"
+    },
+    {
+      "bar": 117,
+      "text": "E7"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

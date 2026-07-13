@@ -1,0 +1,62 @@
+{
+  "title": "Bad Moon Rising",
+  "artist": "Creedence Clearwater Revival",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 153,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "I see a bad moon rising"
+    },
+    {
+      "bar": 25,
+      "text": "G"
+    },
+    {
+      "bar": 45,
+      "text": "I hear hurricanes blowing"
+    },
+    {
+      "bar": 61,
+      "text": "G"
+    },
+    {
+      "bar": 81,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 89,
+      "text": "Hope you got your things together"
+    },
+    {
+      "bar": 105,
+      "text": "G"
+    },
+    {
+      "bar": 125,
+      "text": "G"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1947475"
+}

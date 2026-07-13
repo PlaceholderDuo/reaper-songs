@@ -1,0 +1,54 @@
+{
+  "title": "Ring of Fire",
+  "artist": "Johnny Cash",
+  "bpm": 120,
+  "key": "G",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 201,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "G"
+    },
+    {
+      "bar": 9,
+      "text": "Love is a burning thing"
+    },
+    {
+      "bar": 25,
+      "text": "I fell into a burning ring of fire"
+    },
+    {
+      "bar": 53,
+      "text": "G"
+    },
+    {
+      "bar": 61,
+      "text": "I fell into a burning ring of fire"
+    },
+    {
+      "bar": 89,
+      "text": "The taste of love is sweet"
+    },
+    {
+      "bar": 105,
+      "text": "I fell into a burning ring of fire"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1955561"
+}

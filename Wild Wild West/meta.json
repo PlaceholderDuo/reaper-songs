@@ -1,0 +1,78 @@
+{
+  "ug_tab_id": "2396293",
+  "title": "Wild Wild West",
+  "artist": "Will Smith",
+  "bpm": 120,
+  "key": "Ebm",
+  "tuning": "E A D G B E",
+  "capo": "",
+  "difficulty": "novice",
+  "duration_bars": 385,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 13 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Wild Wild West - Will Smith"
+    },
+    {
+      "bar": 9,
+      "text": "|   |   |"
+    },
+    {
+      "bar": 25,
+      "text": "wicki-wicki Wild Wild West, Jim West, desperado, rough rider"
+    },
+    {
+      "bar": 77,
+      "text": "Now, who ya gonna call? (Not the G.B.'s)"
+    },
+    {
+      "bar": 93,
+      "text": "When I roll into the (Wild, Wild West)"
+    },
+    {
+      "bar": 113,
+      "text": "*"
+    },
+    {
+      "bar": 185,
+      "text": "Tryin' to bring down me, the champion"
+    },
+    {
+      "bar": 221,
+      "text": "We goin' straight  to the Wild, Wild West"
+    },
+    {
+      "bar": 237,
+      "text": "yeahhh!"
+    },
+    {
+      "bar": 253,
+      "text": "To any outlaw tryin to draw, thinkin' you're bad"
+    },
+    {
+      "bar": 289,
+      "text": "We goin' straight  to the Wild, Wild West"
+    },
+    {
+      "bar": 313,
+      "text": "(The Wild Wild West)"
+    },
+    {
+      "bar": 325,
+      "text": "We goin' straight (straight) to (to) the Wild, Wild West (the Wild Wild West)"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

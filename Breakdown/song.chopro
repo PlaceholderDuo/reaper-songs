@@ -1,0 +1,54 @@
+{title: OFFICIAL BREAKDOWN TABS}
+{artist: Tom Petty And The Heartbreakers}
+{key: Am}
+
+{start_of_verse: Intro 1}
+[Refrain]
+{end_of_verse}
+
+{start_of_verse: Verse 1}
+@bar=17  [Am]It's [G]alright [Am]if [G]you love me
+@bar=19  [Am]It's [G]alright [Am]if [G]you don't
+@bar=21  [Am]I'm [G]not [Am]afraid [G]of you runnin' away, honey
+Am       G            Fmaj7
+@bar=23  I get the feeling you won't
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+@bar=26  [Am]There [G]is [Am]no [G]sense in pretending
+@bar=28  [Am]Your [G]eyes [Am]give [G]you away
+@bar=30  [Am]Something [G]inside [Am]you [G]is feeling like I do
+Am         G            Fmaj7
+@bar=32  We said all there is to say
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=35  [Am]Baby, [G]breakdown, [F]go [G]and give it to me
+@bar=38  [Am]Breakdown, [G]and, [F]take [G]me through the night
+@bar=40  [Am]Breakdown, [G]now [F]I'm [G]standin' here, can't you see?
+Am     G              Fmaj7
+Breakdown, it's all right
+Fmaj7
+It's all right
+[Am]It's [G]all right
+[Break]
+[Refrain]
+[Am]Am [G]G [Am]Am [G]G [Am]Am [G]G [Am]Fmaj7
+{end_of_chorus}
+
+{start_of_chorus: Chorus 2}
+@bar=48  [Am]Breakdown, [G]go [F]and [G]give it to me
+@bar=63  [Am]Breakdown, [G]and, [F]take [G]me through the night
+@bar=65  [Am]Breakdown, [G]now [F]I'm [G]standin' here, can't you see?
+Am     G              Fmaj7
+Breakdown, it's all right
+Fmaj7
+It's all right
+{end_of_chorus}
+
+{start_of_verse: Outro 1}
+[Am]It's [G]all [Am]right
+[Fade Out]
+X
+{end_of_verse}
+

@@ -1,0 +1,49 @@
+{
+  "title": "I DONT KNOW A THING ABOUT LOVE",
+  "artist": "Cody Johnson",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "2nd fret",
+  "difficulty": "Absolute Beginner",
+  "duration_bars": 173,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 6 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "I talked to the man in the moon"
+    },
+    {
+      "bar": 37,
+      "text": "'Cause I don't know a thing about love,"
+    },
+    {
+      "bar": 61,
+      "text": "Then I asked him, \"Where is she tonight?"
+    },
+    {
+      "bar": 77,
+      "text": "'Cause I don't know a thing about love,"
+    },
+    {
+      "bar": 125,
+      "text": "Now I don't know a thing about love,"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

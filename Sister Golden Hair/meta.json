@@ -1,0 +1,57 @@
+{
+  "title": "Sister Golden Hair",
+  "artist": "America",
+  "bpm": 120,
+  "key": "E",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 117,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "C#m A E Esus4 E G#m"
+    },
+    {
+      "bar": 9,
+      "text": "Well I tried to make it sunday, but I got so damned depressed"
+    },
+    {
+      "bar": 25,
+      "text": "G#m"
+    },
+    {
+      "bar": 45,
+      "text": "Will you meet me in the middle, will you meet me in the air?"
+    },
+    {
+      "bar": 61,
+      "text": "C#m A E Esus4 E G#m"
+    },
+    {
+      "bar": 69,
+      "text": "Well, I keep on thinkin' 'bout you, Sister Golden Hair surprise"
+    },
+    {
+      "bar": 85,
+      "text": "Will you meet me in the middle, will you meet me in the air?"
+    },
+    {
+      "bar": 101,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

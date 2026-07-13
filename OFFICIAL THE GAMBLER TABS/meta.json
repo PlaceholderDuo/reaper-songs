@@ -1,0 +1,53 @@
+{
+  "title": "OFFICIAL THE GAMBLER TABS",
+  "artist": "Kenny Rogers",
+  "bpm": 120,
+  "key": "Eb",
+  "tuning": "E A D G B E",
+  "capo": "1st fret",
+  "difficulty": "",
+  "duration_bars": 377,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "On a warm summer's eve"
+    },
+    {
+      "bar": 9,
+      "text": "On a train bound for nowhere"
+    },
+    {
+      "bar": 85,
+      "text": "D"
+    },
+    {
+      "bar": 129,
+      "text": "D"
+    },
+    {
+      "bar": 169,
+      "text": "D#"
+    },
+    {
+      "bar": 257,
+      "text": "D#"
+    },
+    {
+      "bar": 293,
+      "text": "D#"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

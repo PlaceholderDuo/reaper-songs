@@ -1,0 +1,45 @@
+{
+  "title": "Gravity",
+  "artist": "John Mayer",
+  "bpm": 82,
+  "key": "G",
+  "duration_bars": 96,
+  "time_sig": [
+    4,
+    4
+  ],
+  "snapshot_id": 6,
+  "notes": "Bluesy feel. Leave space in the vocal. Solo builds gradually.",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "🎸 Intro"
+    },
+    {
+      "bar": 9,
+      "text": "Gravity is working against me..."
+    },
+    {
+      "bar": 17,
+      "text": "Gravity, stay the hell away from me..."
+    },
+    {
+      "bar": 33,
+      "text": "🎸 Solo"
+    },
+    {
+      "bar": 65,
+      "text": "Gravity, stay the hell away from me..."
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 6
+    }
+  ],
+  "ug_tab_id": "2417205",
+  "tuning": "E A D G B E"
+}

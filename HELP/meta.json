@@ -1,0 +1,57 @@
+{
+  "title": "HELP",
+  "artist": "The Beatles",
+  "bpm": 120,
+  "key": "A",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "Intermediate",
+  "duration_bars": 157,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Help!"
+    },
+    {
+      "bar": 21,
+      "text": "Bm                Bm/A"
+    },
+    {
+      "bar": 53,
+      "text": "When I was younger, so much younger than today,"
+    },
+    {
+      "bar": 69,
+      "text": "Bm                                 Bm/A    G                            G/F#"
+    },
+    {
+      "bar": 81,
+      "text": "And now my life has changed in oh so many ways,"
+    },
+    {
+      "bar": 97,
+      "text": "Bm                                 Bm/A    G                            G/F#"
+    },
+    {
+      "bar": 109,
+      "text": "When I was younger, so much younger than today,"
+    },
+    {
+      "bar": 125,
+      "text": "Bm                                 Bm/A    G                            G/F#"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "title": "Midnight Rider",
+  "artist": "The Allman Brothers Band",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 157,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "D"
+    },
+    {
+      "bar": 13,
+      "text": "to keep from hiding"
+    },
+    {
+      "bar": 25,
+      "text": "Gm"
+    },
+    {
+      "bar": 37,
+      "text": "D"
+    },
+    {
+      "bar": 53,
+      "text": "Gm"
+    },
+    {
+      "bar": 65,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 73,
+      "text": "D"
+    },
+    {
+      "bar": 89,
+      "text": "Gm"
+    },
+    {
+      "bar": 101,
+      "text": "Gm"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2611482"
+}

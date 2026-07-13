@@ -1,0 +1,21 @@
+{
+  "title": "Sweet Home Chicago",
+  "artist": "Robert Johnson / Traditional Blues",
+  "bpm": 120,
+  "key": "E",
+  "duration_bars": 96,
+  "time_sig": [4, 4],
+  "snapshot_id": 5,
+  "notes": "12-bar blues. Leave room for improv solo sections — extend duration_bars as needed in performance. Dumble ODS capture shines here.",
+  "lyrics": [
+    { "bar": 1,  "text": "🎸 12-bar intro" },
+    { "bar": 13, "text": "Oh, baby don't you want to go..." },
+    { "bar": 25, "text": "Back to the land of California..." },
+    { "bar": 37, "text": "🎸 Solo" },
+    { "bar": 49, "text": "Oh, baby don't you want to go..." },
+    { "bar": 61, "text": "🎸 Outro / tag" }
+  ],
+  "cue_events": [
+    { "bar": 1, "type": "program_change", "channel": 1, "value": 5 }
+  ]
+}

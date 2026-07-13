@@ -1,0 +1,76 @@
+{title: Old Man}
+{artist: Neil Young}
+{key: }
+
+{start_of_verse: Intro 1}
+First chord is played as follows...
+Hammer on and off G at 5th fret x3 then slide same chord structure down to 2nd fret doing strum
+down, up, down while doing hammer ons and pull offs on the high e string at frets 3 then 2.
+e|-0-|---|
+B|---|-6-|
+G|-5-|---|
+D|-0-|---|
+A|-0-|---|
+E|-x-|-x-| Mute with thumb
+{end_of_verse}
+
+{start_of_chorus: Chorus 1}
+@bar=31  Old man, look at my life, I'm a lot like you were
+@bar=32  Old man, look at my life, I'm a lot like you were
+{end_of_chorus}
+
+{start_of_verse: Verse 1}
+@bar=35  Old man, look at my life
+@bar=46  Twenty four and there's so much more
+@bar=48  Live alone in a paradise
+@bar=49  That makes me think of two
+{end_of_verse}
+
+{start_of_verse: Verse 2}
+@bar=51  Love lost, such a cost
+@bar=53  Give me things that don't get lost
+@bar=55  Like a coin that won't get tossed
+@bar=56  Rollin' home to you
+(Between D and Am7, try Dsus4->D->Dsus2->D, pulling off the high E from the
+3rd fret to 2nd fret to open E, then a quick punch on the 2nd fret again)
+{end_of_verse}
+
+{start_of_chorus: Chorus 2}
+@bar=61  Old man, take a look at my life I'm a lot like you
+@bar=64  I need someone to love me the whole day through
+@bar=68  Oh, one look in my eyes and you can tell that's true
+{end_of_chorus}
+
+{start_of_verse: Verse 3}
+@bar=78  Lullabies, look in your eyes
+@bar=80  Run around the same old town
+@bar=82  Doesn't mean that much to me
+@bar=83  To mean that much to you
+{end_of_verse}
+
+{start_of_verse: Verse 4}
+@bar=85  I've been first and last
+@bar=87  Look at how the time goes past
+@bar=88  But I'm all alone at last
+@bar=90  Rolling home to you
+{end_of_verse}
+
+{start_of_chorus: Chorus 3}
+@bar=95  Old man, take a look at my life I'm a lot like you
+@bar=99  I need someone to love me the whole day through
+@bar=102  Oh, one look in my eyes and you can tell that's true
+{end_of_chorus}
+
+{start_of_verse: Outro 1}
+@bar=109  Old man, look at my life, I'm a lot like you were
+@bar=111  Old man, look at my life, I'm a lot like you were
+[FM7]   : x00560
+[Dsus4] : x00233
+[Dsus2] : x00230
+[Am7]   : x02010
+[Em7]   : 022030
+FM7 is x00560, and you repeatedly hammer-on the third (G) string (0h5).
+The mention of Dsus4 is to indicate that you should fiddle around with the
+high E string, between D, Dsus4 and Dsus2.
+{end_of_verse}
+

@@ -1,0 +1,61 @@
+{
+  "title": "Cover Me Up",
+  "artist": "Morgan Wallen",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 317,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "D"
+    },
+    {
+      "bar": 9,
+      "text": "D"
+    },
+    {
+      "bar": 17,
+      "text": "G"
+    },
+    {
+      "bar": 81,
+      "text": "So girl, leave your boots by the bed"
+    },
+    {
+      "bar": 133,
+      "text": "G"
+    },
+    {
+      "bar": 185,
+      "text": "So girl, hang your dress out to dry"
+    },
+    {
+      "bar": 237,
+      "text": "D"
+    },
+    {
+      "bar": 245,
+      "text": "So girl, leave your boots by the bed"
+    },
+    {
+      "bar": 301,
+      "text": "X"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

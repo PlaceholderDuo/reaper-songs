@@ -1,0 +1,53 @@
+{
+  "title": "NIGHT MOVES",
+  "artist": "Bob Seger & The Silver Bullet Band",
+  "bpm": 120,
+  "key": "",
+  "duration_bars": 389,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 7 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "F"
+    },
+    {
+      "bar": 53,
+      "text": "Trying' to make some front page drivein news"
+    },
+    {
+      "bar": 121,
+      "text": "Tryin' to lose those awkward teenage blues"
+    },
+    {
+      "bar": 141,
+      "text": "Bridge 1"
+    },
+    {
+      "bar": 149,
+      "text": "Cmaj7  G"
+    },
+    {
+      "bar": 181,
+      "text": "G"
+    },
+    {
+      "bar": 365,
+      "text": "C"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "2587140",
+  "tuning": "E A D G B E",
+  "capo": "1"
+}

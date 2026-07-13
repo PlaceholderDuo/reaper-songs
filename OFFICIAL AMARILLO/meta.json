@@ -1,0 +1,61 @@
+{
+  "title": "OFFICIAL AMARILLO",
+  "artist": "MORNING TABS by George Strait",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 141,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 9 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Intro 1"
+    },
+    {
+      "bar": 9,
+      "text": "Amarillo by mornin'"
+    },
+    {
+      "bar": 25,
+      "text": "When that sun is high in that Texas sky"
+    },
+    {
+      "bar": 41,
+      "text": "They took my saddle in Houston"
+    },
+    {
+      "bar": 57,
+      "text": "But I'll be lookin' for eight when they pull that gate"
+    },
+    {
+      "bar": 73,
+      "text": "Interlude 1"
+    },
+    {
+      "bar": 81,
+      "text": "Amarillo by mornin'"
+    },
+    {
+      "bar": 97,
+      "text": "I ain't got a dime but what I got is mine"
+    },
+    {
+      "bar": 121,
+      "text": "Outro 1"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

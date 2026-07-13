@@ -1,0 +1,69 @@
+{
+  "title": "Come Together",
+  "artist": "The Beatles",
+  "bpm": 120,
+  "key": "Dm",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 277,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 11 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "Bm"
+    },
+    {
+      "bar": 9,
+      "text": "Bm"
+    },
+    {
+      "bar": 41,
+      "text": "Bm"
+    },
+    {
+      "bar": 77,
+      "text": "Come together right now over me"
+    },
+    {
+      "bar": 85,
+      "text": "Bm"
+    },
+    {
+      "bar": 121,
+      "text": "Come together right now over me"
+    },
+    {
+      "bar": 129,
+      "text": "Solo 1"
+    },
+    {
+      "bar": 137,
+      "text": "Bm"
+    },
+    {
+      "bar": 145,
+      "text": "Bm"
+    },
+    {
+      "bar": 181,
+      "text": "Come together right now over me"
+    },
+    {
+      "bar": 189,
+      "text": "Bm"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ]
+}

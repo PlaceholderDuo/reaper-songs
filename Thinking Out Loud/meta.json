@@ -1,0 +1,58 @@
+{
+  "title": "Thinking Out Loud",
+  "artist": "Ed Sheeran",
+  "bpm": 120,
+  "key": "D",
+  "tuning": "E A D G B E",
+  "capo": "No capo",
+  "difficulty": "",
+  "duration_bars": 277,
+  "time_sig": [
+    4,
+    4
+  ],
+  "notes": "Imported from Ultimate Guitar. 8 sections",
+  "lyrics": [
+    {
+      "bar": 1,
+      "text": "D D/F#                                G             A"
+    },
+    {
+      "bar": 53,
+      "text": "People fall in love in mysterious ways"
+    },
+    {
+      "bar": 73,
+      "text": "D D/F# G    A7                       D D/F#"
+    },
+    {
+      "bar": 105,
+      "text": "D D/F#                               G           A"
+    },
+    {
+      "bar": 157,
+      "text": "People fall in love in mysterious ways"
+    },
+    {
+      "bar": 177,
+      "text": "D D/F# G    A7                       D D/F#"
+    },
+    {
+      "bar": 209,
+      "text": "D D/F# G A D D/F# G A"
+    },
+    {
+      "bar": 217,
+      "text": "G A            D D/F# G    A7                       D D/F#"
+    }
+  ],
+  "cue_events": [
+    {
+      "bar": 1,
+      "type": "program_change",
+      "channel": 1,
+      "value": 0
+    }
+  ],
+  "ug_tab_id": "1954983"
+}
